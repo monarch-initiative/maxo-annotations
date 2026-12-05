@@ -1,11 +1,17 @@
 """Validate MAxO annotation TSV files against the LinkML schema and current ontologies."""
 
+import csv
 import json
-from dataclasses import dataclass, field
+import sys
+from collections import Counter
+from dataclasses import astuple, dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
+import click
 from jsonschema.validators import validator_for
+
+from maxoa.ontology import load_obographs
 
 SCHEMA_FILE = Path(__file__).resolve().parent / "schema" / "maxoa.schema.json"
 
@@ -166,3 +172,67 @@ def check_duplicates(table: Table, cls: str) -> list[Finding]:
         else:
             first_seen[key] = lineno
     return findings
+
+
+def validate_file(path: Path, terms: dict, prefixes: set[str]) -> list[Finding]:
+    table = read_table(path)
+    cls = detect_class(table.columns)
+    if cls is None:
+        return table.findings + [Finding(
+            str(path), table.header_line, "", "", "unknown-format", ERROR,
+            "header matches neither TreatmentAnnotation nor DiagnosticAnnotation",
+        )]
+    return (
+        table.findings
+        + check_structure(table, cls)
+        + check_terms(table, cls, terms, prefixes)
+        + check_duplicates(table, cls)
+    )
+
+
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+DEFAULT_FILES = (
+    REPO_ROOT / "data" / "maxo-annotations.tsv",
+    REPO_ROOT / "data" / "poet" / "maxo_diagnostic_annotations.tsv",
+)
+REPORT_COLUMNS = ("file", "line", "column", "value", "rule", "severity", "message")
+
+
+def _plural(n: int, word: str) -> str:
+    return f"{n} {word}" + ("" if n == 1 else "s")
+
+
+@click.command()
+@click.argument("files", nargs=-1, type=click.Path(exists=True, dir_okay=False, path_type=Path))
+@click.option("-O", "--ontology", "ontologies", multiple=True,
+              type=click.Path(exists=True, dir_okay=False, path_type=Path),
+              help="OBO Graphs JSON (maxo.json, hp.json, mondo.json, ...). Repeatable. "
+                   "Ids are only checked against ontologies given here.")
+@click.option("-o", "--output", type=click.File("w"), default="-", help="Report TSV (default: stdout).")
+def validate(files: tuple[Path, ...], ontologies: tuple[Path, ...], output) -> None:
+    """Validate annotation files and report rows that need fixing.
+
+    FILES defaults to data/maxo-annotations.tsv and
+    data/poet/maxo_diagnostic_annotations.tsv. Exits 1 if any error is found.
+    """
+    terms, prefixes = load_obographs(list(ontologies))
+    if ontologies:
+        click.echo(f"Loaded {len(terms)} terms from {', '.join(sorted(prefixes))}", err=True)
+    else:
+        click.echo("No --ontology given: skipping term checks", err=True)
+
+    writer = csv.writer(output, delimiter="\t", lineterminator="\n")
+    writer.writerow(REPORT_COLUMNS)
+    counts: Counter = Counter()
+    for path in files or DEFAULT_FILES:
+        for f in validate_file(path, terms, prefixes):
+            writer.writerow(astuple(f))
+            counts[(f.severity, f.rule)] += 1
+
+    for (severity, rule), n in sorted(counts.items()):
+        click.echo(f"  {severity:<8} {rule:<16} {n}", err=True)
+    errors = sum(n for (s, _), n in counts.items() if s == ERROR)
+    warnings = sum(n for (s, _), n in counts.items() if s == WARNING)
+    click.echo(f"{_plural(errors, 'error')}, {_plural(warnings, 'warning')}", err=True)
+    if errors:
+        sys.exit(1)
