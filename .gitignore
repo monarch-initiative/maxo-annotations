@@ -49,6 +49,7 @@ htmlcov/
 data/automaxo/automaxo-annotations.tsv
 data/merged-annotations.tsv
 data/reports/
+tmp/
 
 # Legacy
 docs/_static/.github/
