@@ -1,0 +1,188 @@
+{
+    "$defs": {
+        "DiagnosticAnnotation": {
+            "additionalProperties": false,
+            "description": "A medical action through which a phenotypic feature can be observed.",
+            "properties": {
+                "creator_id": {
+                    "description": "ORCID of the curator.",
+                    "pattern": "^ORCID:\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$",
+                    "type": "string"
+                },
+                "hpo_id": {
+                    "description": "HPO identifier of the phenotypic feature.",
+                    "pattern": "^HP:\\d{7}$",
+                    "type": "string"
+                },
+                "hpo_label": {
+                    "description": "Label of the HPO term.",
+                    "type": "string"
+                },
+                "maxo_id": {
+                    "description": "MAxO identifier of the medical action.",
+                    "pattern": "^MAXO:\\d{7}$",
+                    "type": "string"
+                },
+                "maxo_label": {
+                    "description": "Label of the MAxO term.",
+                    "type": "string"
+                },
+                "predicate_id": {
+                    "$ref": "#/$defs/PredicateEnum",
+                    "description": "How the phenotypic feature is observable through the medical action."
+                }
+            },
+            "required": [
+                "hpo_id",
+                "hpo_label",
+                "predicate_id",
+                "maxo_id",
+                "maxo_label",
+                "creator_id"
+            ],
+            "title": "DiagnosticAnnotation",
+            "type": "object"
+        },
+        "EvidenceEnum": {
+            "description": "",
+            "enum": [
+                "PCS",
+                "TAS"
+            ],
+            "title": "EvidenceEnum",
+            "type": "string"
+        },
+        "PredicateEnum": {
+            "description": "",
+            "enum": [
+                "is_observable_through",
+                "is_prenatally_observable_through"
+            ],
+            "title": "PredicateEnum",
+            "type": "string"
+        },
+        "RelationEnum": {
+            "description": "The relations in docs/_static/relations.csv.",
+            "enum": [
+                "treats",
+                "prevents",
+                "investigates",
+                "contraindicated",
+                "lack of observed response"
+            ],
+            "title": "RelationEnum",
+            "type": "string"
+        },
+        "TreatmentAnnotation": {
+            "additionalProperties": false,
+            "description": "A medical action applied to a phenotypic feature in persons with a disease, with the publication it was taken from.",
+            "properties": {
+                "author": {
+                    "description": "ORCID of the curator.",
+                    "pattern": "^ORCID:\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$",
+                    "type": "string"
+                },
+                "comment": {
+                    "description": "Free text comment.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "created": {
+                    "description": "Date the annotation was created, YYYY-MM-DD.",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                    "type": "string"
+                },
+                "disease_id": {
+                    "description": "Mondo identifier of the disease.",
+                    "pattern": "^MONDO:\\d{7}$",
+                    "type": "string"
+                },
+                "disease_name": {
+                    "description": "Label of the disease.",
+                    "type": "string"
+                },
+                "evidence": {
+                    "$ref": "#/$defs/EvidenceEnum",
+                    "description": "Evidence code."
+                },
+                "extension_id": {
+                    "description": "Optional CHEBI identifier specialising the medical action (e.g. the drug).",
+                    "pattern": "^CHEBI:\\d+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "extension_name": {
+                    "description": "Label of the extension term.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "hpo_id": {
+                    "description": "HPO identifier of the phenotypic feature.",
+                    "pattern": "^HP:\\d{7}$",
+                    "type": "string"
+                },
+                "last_updated": {
+                    "description": "Date of the last change, YYYY-MM-DD.",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "maxo_id": {
+                    "description": "MAxO identifier of the medical action.",
+                    "pattern": "^MAXO:\\d{7}$",
+                    "type": "string"
+                },
+                "maxo_name": {
+                    "description": "Label of the MAxO term.",
+                    "type": "string"
+                },
+                "other": {
+                    "description": "Additional notes.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "relation": {
+                    "$ref": "#/$defs/RelationEnum",
+                    "description": "How the medical action relates to the phenotypic feature."
+                },
+                "source_id": {
+                    "description": "PubMed identifier or NCBI Bookshelf URL the annotation was taken from.",
+                    "pattern": "^(PMID:\\d+|https://www\\.ncbi\\.nlm\\.nih\\.gov/books/NBK\\d+/?)$",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "disease_id",
+                "disease_name",
+                "source_id",
+                "maxo_id",
+                "maxo_name",
+                "hpo_id",
+                "relation",
+                "evidence",
+                "author",
+                "created"
+            ],
+            "title": "TreatmentAnnotation",
+            "type": "object"
+        }
+    },
+    "$id": "https://w3id.org/monarch-initiative/maxo-annotations",
+    "$schema": "https://json-schema.org/draft/2019-09/schema",
+    "additionalProperties": true,
+    "metamodel_version": "1.12.0",
+    "title": "maxoa",
+    "type": "object",
+    "version": null
+}
+

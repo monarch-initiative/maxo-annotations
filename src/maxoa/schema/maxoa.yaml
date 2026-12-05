@@ -1,0 +1,158 @@
+id: https://w3id.org/monarch-initiative/maxo-annotations
+name: maxoa
+title: MAxO annotation files
+description: >-
+  Row schemas for the MAxO annotation TSV files: the treatment annotations
+  (data/maxo-annotations.tsv and its POET and automaxo sources) and the
+  diagnostic annotations (data/poet/maxo_diagnostic_annotations.tsv).
+  One row of a file is one instance of a class. Empty cells are absent values.
+license: CC-BY-4.0
+prefixes:
+  linkml: https://w3id.org/linkml/
+  maxoa: https://w3id.org/monarch-initiative/maxo-annotations/
+  MAXO: http://purl.obolibrary.org/obo/MAXO_
+  HP: http://purl.obolibrary.org/obo/HP_
+  MONDO: http://purl.obolibrary.org/obo/MONDO_
+  CHEBI: http://purl.obolibrary.org/obo/CHEBI_
+  RO: http://purl.obolibrary.org/obo/RO_
+default_prefix: maxoa
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  TreatmentAnnotation:
+    description: >-
+      A medical action applied to a phenotypic feature in persons with a disease,
+      with the publication it was taken from.
+    slots:
+      - disease_id
+      - disease_name
+      - source_id
+      - maxo_id
+      - maxo_name
+      - hpo_id
+      - relation
+      - evidence
+      - extension_id
+      - extension_name
+      - comment
+      - other
+      - author
+      - last_updated
+      - created
+    slot_usage:
+      disease_id: {required: true}
+      disease_name: {required: true}
+      source_id: {required: true}
+      maxo_id: {required: true}
+      maxo_name: {required: true}
+      hpo_id: {required: true}
+      relation: {required: true}
+      evidence: {required: true}
+      author: {required: true}
+      created: {required: true}
+
+  DiagnosticAnnotation:
+    description: A medical action through which a phenotypic feature can be observed.
+    slots:
+      - hpo_id
+      - hpo_label
+      - predicate_id
+      - maxo_id
+      - maxo_label
+      - creator_id
+    slot_usage:
+      hpo_id: {required: true}
+      hpo_label: {required: true}
+      predicate_id: {required: true}
+      maxo_id: {required: true}
+      maxo_label: {required: true}
+      creator_id: {required: true}
+
+slots:
+  disease_id:
+    description: Mondo identifier of the disease.
+    pattern: "^MONDO:\\d{7}$"
+  disease_name:
+    description: Label of the disease.
+  source_id:
+    description: PubMed identifier or NCBI Bookshelf URL the annotation was taken from.
+    pattern: "^(PMID:\\d+|https://www\\.ncbi\\.nlm\\.nih\\.gov/books/NBK\\d+/?)$"
+  maxo_id:
+    description: MAxO identifier of the medical action.
+    pattern: "^MAXO:\\d{7}$"
+  maxo_name:
+    description: Label of the MAxO term.
+  maxo_label:
+    description: Label of the MAxO term.
+  hpo_id:
+    description: HPO identifier of the phenotypic feature.
+    pattern: "^HP:\\d{7}$"
+  hpo_label:
+    description: Label of the HPO term.
+  relation:
+    description: How the medical action relates to the phenotypic feature.
+    range: RelationEnum
+  evidence:
+    description: Evidence code.
+    range: EvidenceEnum
+  extension_id:
+    description: Optional CHEBI identifier specialising the medical action (e.g. the drug).
+    pattern: "^CHEBI:\\d+$"
+  extension_name:
+    description: Label of the extension term.
+  comment:
+    description: Free text comment.
+  other:
+    description: Additional notes.
+  author:
+    description: ORCID of the curator.
+    pattern: "^ORCID:\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+  creator_id:
+    description: ORCID of the curator.
+    pattern: "^ORCID:\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+  last_updated:
+    description: Date of the last change, YYYY-MM-DD.
+    pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+  created:
+    description: Date the annotation was created, YYYY-MM-DD.
+    pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+  predicate_id:
+    description: How the phenotypic feature is observable through the medical action.
+    range: PredicateEnum
+
+enums:
+  RelationEnum:
+    description: The relations in docs/_static/relations.csv.
+    permissible_values:
+      treats:
+        description: >-
+          The medical action can be used to treat the phenotypic feature indicated
+          by the HPO term in persons with the indicated disease.
+      prevents:
+        description: >-
+          The medical action can be used to prevent the phenotypic feature indicated
+          by the HPO term in persons with the indicated disease.
+      investigates:
+        description: >-
+          The medical action can be used to investigate the phenotypic feature
+          indicated by the HPO term in persons with the indicated disease.
+      contraindicated:
+        description: >-
+          The medical action should not be used because it may be harmful to
+          persons with the indicated disease.
+      lack of observed response:
+        description: >-
+          The medical action was applied to persons with the indicated disease
+          without a positive or negative response being observed.
+  EvidenceEnum:
+    permissible_values:
+      PCS:
+        description: Published clinical study.
+      TAS:
+        description: Traceable author statement.
+  PredicateEnum:
+    permissible_values:
+      is_observable_through:
+      is_prenatally_observable_through:
