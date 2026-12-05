@@ -12,6 +12,13 @@ dependencies = [
     "hpo-toolkit>=0.8",
     "pronto>=2.5",
     "certifi",
+    "jsonschema>=4",
+]
+
+[dependency-groups]
+dev = [
+    "linkml>=1.8",
+    "pytest>=8",
 ]
 
 [project.scripts]
