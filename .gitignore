@@ -6,3 +6,4 @@ docs/venv/
 scripts/am_summary.tex
 scripts/am_summary.tsv
 scripts/amvenv/
+.DS_Store
