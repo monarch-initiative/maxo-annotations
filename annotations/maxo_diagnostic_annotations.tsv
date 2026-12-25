@@ -366,6 +366,7 @@ HP:0000291	Abnormality of facial adipose tissue	is_observable_through	MAXO:00350
 HP:0000292	Loss of facial adipose tissue	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000293	Full cheeks	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000294	Low anterior hairline	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0000294	Low anterior hairline	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:0000295	Doll-like facies	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000297	Facial hypotonia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000298	Mask-like facies	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -430,6 +431,7 @@ HP:0000347	Micrognathia	is_observable_through	MAXO:0035069	dysmorphology assessm
 HP:0000348	High forehead	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000348	High forehead	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000349	Widow's peak	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0000349	Widow's peak	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:0000350	Small forehead	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000350	Small forehead	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000356	Abnormality of the outer ear	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -716,6 +718,7 @@ HP:0000598	Abnormality of the ear	is_prenatally_observable_through	MAXO:0000520	
 HP:0000598	Abnormality of the ear	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000599	Abnormality of the frontal hairline	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000599	Abnormality of the frontal hairline	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0000599	Abnormality of the frontal hairline	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:0000600	Abnormality of the pharynx	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000601	Hypotelorism	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000601	Hypotelorism	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -796,9 +799,11 @@ HP:0000677	Oligodontia	is_observable_through	MAXO:0035065	dentist evaluation	ORC
 HP:0000678	Dental crowding	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000679	Taurodontia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000680	Delayed eruption of primary teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0000680	Delayed eruption of primary teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0000682	Abnormal dental enamel morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000683	Grayish enamel	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000684	Delayed eruption of teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0000684	Delayed eruption of teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0000685	Hypoplasia of teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000687	Widely spaced teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000689	Dental malocclusion	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
@@ -807,13 +812,16 @@ HP:0000691	Microdontia	is_observable_through	MAXO:0035065	dentist evaluation	ORC
 HP:0000692	Tooth malposition	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000694	Odontodysplasia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000695	Natal tooth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0000695	Natal tooth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0000696	Delayed eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0000696	Delayed eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0000698	Conical tooth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000699	Diastema	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000700	Periapical bone loss	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000703	Dentinogenesis imperfecta	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000704	Periodontitis	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000705	Amelogenesis imperfecta	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0000706	Eruption failure	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0000706	Eruption failure	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0000707	Abnormality of the nervous system	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000708	Atypical behavior	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
@@ -1683,6 +1691,7 @@ HP:0001562	Oligohydramnios	is_prenatally_observable_through	MAXO:0000520	fetal u
 HP:0001563	Fetal polyuria	is_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0001563	Fetal polyuria	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0001566	Widely-spaced maxillary central incisors	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0001571	Multiple impacted teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0001571	Multiple impacted teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0001572	Macrodontia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0001574	Abnormality of the integument	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
@@ -3044,6 +3053,7 @@ HP:0002850	Decreased circulating IgM concentration	is_observable_through	MAXO:00
 HP:0002851	Increased double-negative T cell number	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0002851	Increased double-negative T cell number	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0002853	Increased HLA-DR+ CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0002853	Increased HLA-DR+ CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0002853	Increased HLA-DR+ CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0002857	Genu valgum	is_observable_through	MAXO:0010357	lower limb radiographic procedure	ORCID:0000-0002-0736-9199
 HP:0002858	Meningioma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -4265,8 +4275,10 @@ HP:0004428	Elfin facies	is_observable_through	MAXO:0035069	dysmorphology assessm
 HP:0004429	Recurrent viral infections	is_observable_through	MAXO:0000690	infectious disease internist evaluation	ORCID:0000-0002-0736-9199
 HP:0004430	Severe combined immunodeficiency	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
 HP:0004431	Reduced circulating complement concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0004431	Reduced circulating complement concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0004432	Agammaglobulinemia	is_observable_through	MAXO:0035026	circulating immunoglobulin measurement	ORCID:0000-0002-0736-9199
 HP:0004433	Decreased secretory IgA concentration	is_observable_through	MAXO:0035122	cell function assay	ORCID:0000-0002-0736-9199
+HP:0004434	Decreased circulating complement C8 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0004434	Decreased circulating complement C8 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0004437	Cranial hyperostosis	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0004437	Cranial hyperostosis	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
@@ -4456,6 +4468,7 @@ HP:0004762	Hypoplasia of right ventricle	is_observable_through	MAXO:0010203	echo
 HP:0004763	Paroxysmal supraventricular tachycardia	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
 HP:0004764	Myxomatous mitral valve degeneration	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0004768	Sparse anterior scalp hair	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0004768	Sparse anterior scalp hair	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:0004771	Premature graying of body hair	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0004779	Brittle scalp hair	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0004780	Elbow hypertrichosis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
@@ -4807,6 +4820,10 @@ HP:0005231	Chronic gastritis	is_observable_through	MAXO:0035037	gastroscopy	ORCI
 HP:0005232	Pancreatic dysplasia	is_observable_through	MAXO:0001310	MRI of the pancreas	ORCID:0000-0002-0736-9199
 HP:0005232	Pancreatic dysplasia	is_observable_through	MAXO:0035049	endoscopic retrograde cholangiopancreatography	ORCID:0000-0002-0736-9199
 HP:0005233	Hypoplasia of the gallbladder	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
+HP:0005234	Neonatal intestinal obstruction	is_observable_through	MAXO:0000792	abdominal examination	0000-0002-0736-9199
+HP:0005234	Neonatal intestinal obstruction	is_observable_through	MAXO:0010200	abdominal ultrasonography	0000-0002-0736-9199
+HP:0005234	Neonatal intestinal obstruction	is_observable_through	MAXO:0010351	abdominal radiographic procedure	0000-0002-0736-9199
+HP:0005234	Neonatal intestinal obstruction	is_observable_through	MAXO:0035079	neonatologist evaluation	0000-0002-0736-9199
 HP:0005235	Jejunal atresia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0005235	Jejunal atresia	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
 HP:0005236	Chronic calcifying pancreatitis	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
@@ -4882,6 +4899,7 @@ HP:0005322	Prominent nasal septum	is_observable_through	MAXO:0035069	dysmorpholo
 HP:0005323	Hemifacial hypertrophy	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0005324	Disturbance of facial expression	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0005325	Extension of hair growth on temples to lateral eyebrow	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0005325	Extension of hair growth on temples to lateral eyebrow	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:0005326	Hypoplastic philtrum	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0005327	Loss of facial expression	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0005328	Progeroid facial appearance	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
@@ -4903,6 +4921,7 @@ HP:0005348	Inspiratory stridor	is_observable_through	MAXO:0000487	clinical asses
 HP:0005349	Hypoplasia of the epiglottis	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0005352	Severe T-cell immunodeficiency	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
 HP:0005353	Recurrent herpes	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
+HP:0005356	Decreased circulating complement factor I concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0005356	Decreased circulating complement factor I concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0005357	Defective B cell differentiation	is_observable_through	MAXO:0035122	cell function assay	ORCID:0000-0002-0736-9199
 HP:0005359	Aplasia of the thymus	is_observable_through	MAXO:0010208	neck ultrasonography	ORCID:0000-0002-0736-9199
@@ -4910,6 +4929,7 @@ HP:0005360	Susceptibility to chickenpox	is_observable_through	MAXO:0000690	infec
 HP:0005363	Humoral immunodeficiency	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
 HP:0005366	Recurrent streptococcus pneumoniae infections	is_observable_through	MAXO:0000690	infectious disease internist evaluation	ORCID:0000-0002-0736-9199
 HP:0005368	Abnormality of humoral immunity	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
+HP:0005369	Decreased circulating complement factor H concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0005369	Decreased circulating complement factor H concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0005372	Abnormal B cell physiology	is_observable_through	MAXO:0035122	cell function assay	ORCID:0000-0002-0736-9199
 HP:0005374	Cellular immunodeficiency	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
@@ -4943,8 +4963,10 @@ HP:0005413	Elevated circulating alpha-globulin concentration	is_observable_throu
 HP:0005415	Decreased total CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0005415	Decreased total CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0005416	Decreased circulating complement factor B concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0005416	Decreased circulating complement factor B concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0005419	Decreased T cell activation	is_observable_through	MAXO:0035077	functional T cell assessment	ORCID:0000-0002-0736-9199
 HP:0005420	Recurrent gram-negative bacterial infections	is_observable_through	MAXO:0000690	infectious disease internist evaluation	ORCID:0000-0002-0736-9199
+HP:0005421	Decreased circulating complement C3 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0005421	Decreased circulating complement C3 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0005422	Absence of CD8+ T cells	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0005422	Absence of CD8+ T cells	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
@@ -5461,12 +5483,16 @@ HP:0006279	Beta-cell dysfunction	is_observable_through	MAXO:0000685	endocrinolog
 HP:0006280	Chronic pancreatitis	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0006282	Generalized hypoplasia of dental enamel	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006283	Multiple unerupted teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006283	Multiple unerupted teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006285	Enamel hypomineralization	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006286	Yellow-brown discoloration of the teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006288	Advanced eruption of teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006288	Advanced eruption of teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006289	Agenesis of central incisor	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006290	Discolored lateral incisors	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006291	Marked delay in eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006291	Marked delay in eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
+HP:0006292	Abnormality of dental eruption	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006292	Abnormality of dental eruption	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006293	Agenesis of maxillary central incisor	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006297	Enamel hypoplasia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
@@ -5479,15 +5505,19 @@ HP:0006313	Widely spaced primary teeth	is_observable_through	MAXO:0035065	dentis
 HP:0006315	Solitary median maxillary central incisor	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006316	Irregularly spaced teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006321	Multiple non-erupting secondary teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006321	Multiple non-erupting secondary teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
+HP:0006323	Premature loss of primary teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006323	Premature loss of primary teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006326	Buried teeth encased in mucopolysaccharide	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006329	Alveolar process hypoplasia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006330	Rotated maxillary central incisors	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006332	Supernumerary maxillary incisor	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006333	Crowded maxillary incisors	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006335	Persistence of primary teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006335	Persistence of primary teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006336	Short dental root	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006337	Premature eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006337	Premature eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006338	Malformation of mandibular premolar	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006339	Conical mandibular incisor	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006342	Peg-shaped maxillary lateral incisors	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
@@ -5497,9 +5527,11 @@ HP:0006347	Microdontia of primary teeth	is_observable_through	MAXO:0035065	denti
 HP:0006349	Agenesis of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006350	Pulp obliteration	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006352	Failure of eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006352	Failure of eruption of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006353	Hypoplasia of the tooth germ	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006355	Agenesis of mandibular central incisor	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006357	Premature loss of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006357	Premature loss of permanent teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006358	Shovel-shaped maxillary central incisors	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006361	Irregular femoral epiphysis	is_observable_through	MAXO:0010357	lower limb radiographic procedure	ORCID:0000-0002-0736-9199
 HP:0006362	Varus deformity of humeral neck	is_observable_through	MAXO:0035043	upper limb radiography	ORCID:0000-0002-0736-9199
@@ -5587,6 +5619,7 @@ HP:0006473	Anterior bowing of long bones	is_observable_through	MAXO:0000595	radi
 HP:0006476	Abnormality of the pancreatic islet cells	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0006477	Abnormal alveolar ridge morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006479	Abnormal dental pulp morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0006480	Spontaneous tooth loss	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0006480	Spontaneous tooth loss	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006481	Abnormal primary tooth morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0006482	Abnormal dental morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
@@ -6877,6 +6910,7 @@ HP:0008283	Fasting hyperinsulinemia	is_observable_through	MAXO:0035005	circulati
 HP:0008283	Fasting hyperinsulinemia	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0008288	Nonketotic hyperglycinemia	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0008288	Nonketotic hyperglycinemia	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
+HP:0008290	Partial complement factor H deficiency	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0008290	Partial complement factor H deficiency	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0008291	Pituitary corticotropic cell adenoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0008293	Long-chain dicarboxylic aciduria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
@@ -6906,6 +6940,7 @@ HP:0008331	Elevated creatine kinase after exercise	is_observable_through	MAXO:00
 HP:0008331	Elevated creatine kinase after exercise	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0008331	Elevated creatine kinase after exercise	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
 HP:0008336	Complex organic aciduria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
+HP:0008338	Partial functional complement factor D deficiency	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0008338	Partial functional complement factor D deficiency	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0008339	Diaminoaciduria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0008341	Distal renal tubular acidosis	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -8101,6 +8136,7 @@ HP:0009887	Abnormality of hair pigmentation	is_observable_through	MAXO:0000671	d
 HP:0009888	Abnormality of secondary sexual hair	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0009889	Localized hirsutism	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0009890	High anterior hairline	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0009890	High anterior hairline	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:0009891	Underdeveloped supraorbital ridges	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0009892	Anotia	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0009893	Telangiectasia of the ear	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
@@ -9411,6 +9447,7 @@ HP:0011073	Abnormality of dental color	is_observable_through	MAXO:0035065	dentis
 HP:0011074	Localized hypoplasia of dental enamel	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0011075	Green teeth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0011078	Abnormal canine tooth morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
+HP:0011079	Impacted tooth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0011079	Impacted tooth	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0011080	Abnormal premolar morphology	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
 HP:0011081	Incisor macrodontia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
@@ -10892,7 +10929,10 @@ HP:0012204	Recurrent vulvovaginal candidiasis	is_observable_through	MAXO:0000671
 HP:0012204	Recurrent vulvovaginal candidiasis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:0012205	Globozoospermia	is_observable_through	MAXO:0035075	sperm analysis	ORCID:0000-0002-0736-9199
 HP:0012206	Abnormal sperm motility	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	ORCID:0000-0002-0736-9199
+HP:0012206	Abnormal sperm motility	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	0000-0002-0736-9199
+HP:0012207	Reduced sperm motility	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	0000-0002-0736-9199
 HP:0012207	Reduced sperm motility	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	ORCID:0000-0002-0736-9199
+HP:0012208	Immotile sperm	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	0000-0002-0736-9199
 HP:0012208	Immotile sperm	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	ORCID:0000-0002-0736-9199
 HP:0012209	Juvenile myelomonocytic leukemia	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012210	Abnormal renal morphology	is_observable_through	MAXO:0000692	nephrologist evaluation	ORCID:0000-0002-0736-9199
@@ -11002,6 +11042,7 @@ HP:0012305	Coarctation of the descending aortic arch	is_prenatally_observable_th
 HP:0012306	Abnormal rib ossification	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
 HP:0012307	Spatulate ribs	is_observable_through	MAXO:0010356	chest radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0012308	Decreased circulating complement C9 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0012308	Decreased circulating complement C9 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0012309	Cutaneous amyloidosis	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:0012310	Abnormal monocyte count	is_observable_through	MAXO:0035072	leukocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0012311	Increased total monocyte count	is_observable_through	MAXO:0035072	leukocyte morphology measurement	ORCID:0000-0002-0736-9199
@@ -11836,6 +11877,7 @@ HP:0020112	Increased regulatory T cell proportion	is_observable_through	MAXO:003
 HP:0020113	Decreased regulatory T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0020113	Decreased regulatory T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0020114	Persistent human papillomavirus infection	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
+HP:0020115	Abnormal CD8+ T cell subset proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0020116	Subcutaneous abscess	is_observable_through	MAXO:0000527	physical examination	0000-0002-0736-9199
 HP:0020116	Subcutaneous abscess	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:0020116	Subcutaneous abscess	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
@@ -11916,6 +11958,7 @@ HP:0020174	Refractory drug response	is_observable_through	MAXO:0000487	clinical 
 HP:0020175	Reduced circulating cholinesterase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0020176	Cholesterol crystalluria	is_observable_through	MAXO:0000143	urine cytology examination	ORCID:0000-0002-0736-9199
 HP:0020177	Abnormal CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0020177	Abnormal CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0020177	Abnormal CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0020178	Abnormal dendritic cell count	is_observable_through	MAXO:0001509	blood cell count	ORCID:0000-0002-0736-9199
 HP:0020179	Abnormal circulating haptoglobin concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -12018,6 +12061,12 @@ HP:0020334	Positive scapular compression test	is_observable_through	MAXO:0000704
 HP:0020338	Malignant melanotic nerve sheath tumor	is_observable_through	MAXO:0000144	histological examination	0000-0002-0736-9199
 HP:0020338	Malignant melanotic nerve sheath tumor	is_observable_through	MAXO:0000424	magnetic resonance imaging procedure	0000-0002-0736-9199
 HP:0020338	Malignant melanotic nerve sheath tumor	is_observable_through	MAXO:0000691	medical oncologist evaluation	0000-0002-0736-9199
+HP:0020339	Increased mucosal-associated invariant T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:0020340	Abnormal mucosal-associated invariant T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:0020341	Unusual periodontitis	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
+HP:0020342	Unusual stomatitis	is_observable_through	MAXO:0000385	biopsy of mouth	0000-0002-0736-9199
+HP:0020342	Unusual stomatitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:0020342	Unusual stomatitis	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0020343	Unusual pharyngitis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:0020343	Unusual pharyngitis	is_observable_through	MAXO:0000706	otolaryngologist evaluation	0000-0002-0736-9199
 HP:0020344	Abnormal mental imagery	is_observable_through	MAXO:0000714	psychiatrist evaluation	0000-0002-0736-9199
@@ -12031,6 +12080,8 @@ HP:0020351	Abnormal CSF folate concentration	is_observable_through	MAXO:0035007	
 HP:0020352	Lisfranc injury	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:0020352	Lisfranc injury	is_observable_through	MAXO:0001311	MRI of the limb	0000-0002-0736-9199
 HP:0020352	Lisfranc injury	is_observable_through	MAXO:0035006	foot radiography	0000-0002-0736-9199
+HP:0020354	Abnormal dental physiology	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
+HP:0020355	Dental hypermobility	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:0020356	Antichromatin antibody positivity	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
 HP:0020357	Head and neck squamous cell carcinoma	is_observable_through	MAXO:0000425	MRI of the head	0000-0002-0736-9199
 HP:0020357	Head and neck squamous cell carcinoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	0000-0002-0736-9199
@@ -12286,6 +12337,7 @@ HP:0025179	Ground-glass opacification	is_observable_through	MAXO:0010314	lung CT
 HP:0025180	Centrilobular ground-glass opacification on pulmonary HRCT	is_observable_through	MAXO:0035024	high-resolution pulmonary computed tomography	ORCID:0000-0002-0736-9199
 HP:0025181	Abdominal aseptic abscess	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0025182	Localized area of pendulous skin	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0025183	Abnormal total CD4+ T cell number	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
 HP:0025186	Marcus Gunn jaw winking synkinesis	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0025188	Retinal vasculitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0025188	Retinal vasculitis	is_observable_through	MAXO:0035004	fundoscopy	ORCID:0000-0002-0736-9199
@@ -12885,6 +12937,7 @@ HP:0025799	Abnormal wrist physiology	is_observable_through	MAXO:0000478	orthoped
 HP:0025801	Nail elevation	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0025802	Talipes varus	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:0025802	Talipes varus	is_observable_through	MAXO:0035006	foot radiography	0000-0002-0736-9199
+HP:0025805	Absent circulating T cells	is_observable_through	MAXO:0001369	T cell count	0000-0002-0736-9199
 HP:0025808	Decreased natural killer cell-induced killing of target cells	is_observable_through	MAXO:0020017	cytotoxicity assay	0000-0002-0736-9199
 HP:0025811	Trichorrhexis invaginata	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:0025811	Trichorrhexis invaginata	is_observable_through	MAXO:0035017	hair microscopy	0000-0002-0736-9199
@@ -12904,6 +12957,11 @@ HP:0025831	Increased Th17 T cell proportion	is_observable_through	MAXO:0035055	f
 HP:0025832	Decreased Th17 T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0025834	Impaired phytohemagglutinin-induced T lymphocyte transformation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0025834	Impaired phytohemagglutinin-induced T lymphocyte transformation	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0025840	Abnormal HLA-DR+ CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:0025841	Decreased HLA-DR+ CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:0025842	Abnormal HLA-DR+ CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:0025843	Increased HLA-DR+ CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:0025844	Decreased HLA-DR+ CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0025846	Decreased natural killer cell perforin expression	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0025850	Abnormal synovial cavity morphology	is_observable_through	MAXO:0001182	arthroscopy	0000-0002-0736-9199
 HP:0025850	Abnormal synovial cavity morphology	is_observable_through	MAXO:0001311	MRI of the limb	0000-0002-0736-9199
@@ -15555,8 +15613,10 @@ HP:0032215	Disseminated cutaneous warts	is_observable_through	MAXO:0000691	medic
 HP:0032216	Lymphocytic infiltration of the colorectal mucosa	is_observable_through	MAXO:0000372	biopsy of large intestine	ORCID:0000-0002-0736-9199
 HP:0032217	Indurated nodule	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0032218	Decreased total CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0032218	Decreased total CD4+ T cell proportion	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
 HP:0032218	Decreased total CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0032219	Increased total CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0032219	Increased total CD4+ T cell proportion	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
 HP:0032219	Increased total CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0032220	Interface hepatitis	is_observable_through	MAXO:0000376	biopsy of liver	ORCID:0000-0002-0736-9199
 HP:0032221	Periportal emperipolesis	is_observable_through	MAXO:0000376	biopsy of liver	ORCID:0000-0002-0736-9199
@@ -16453,10 +16513,14 @@ HP:0033053	Pseudoseizure	is_observable_through	MAXO:0000714	psychiatrist evaluat
 HP:0033054	Myoclonic tremor	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0033055	Impaired ability to plan	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0033056	Impaired ability to organize	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
+HP:0033057	Decreased circulating terminal complement component concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0033057	Decreased circulating terminal complement component concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0033058	Decreased circulating complement C7 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0033058	Decreased circulating complement C7 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
+HP:0033059	Decreased circulating complement C6 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0033059	Decreased circulating complement C6 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0033060	Decreased circulating complement C5 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0033060	Decreased circulating complement C5 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0033061	Increased factor IX activity	is_observable_through	MAXO:0000836	blood coagulation test	ORCID:0000-0002-0736-9199
 HP:0033062	Abnormal factor IX activity	is_observable_through	MAXO:0000836	blood coagulation test	ORCID:0000-0002-0736-9199
 HP:0033063	Shortened sleep phase	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
@@ -16633,6 +16697,7 @@ HP:0033191	Increased circulating selenium concentration	is_observable_through	MA
 HP:0033192	Decreased circulating selenium concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0033192	Decreased circulating selenium concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0033193	Ballooning hepatocyte degeneration	is_observable_through	MAXO:0000376	biopsy of liver	ORCID:0000-0002-0736-9199
+HP:0033193	Ballooning hepatocyte degeneration	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:0033194	Perioral erythema	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:0033194	Perioral erythema	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0033195	Perianal erythema	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
@@ -17031,6 +17096,7 @@ HP:0033506	Increased esterified to free carnitine ratio	is_observable_through	MA
 HP:0033507	Decreased esterified to free carnitine ratio	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0033507	Decreased esterified to free carnitine ratio	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0033508	EBV meningitis	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033508	EBV meningitis	is_observable_through	MAXO:0020034	contrast-enhanced magnetic resonance imaging procedure	0000-0002-0736-9199
 HP:0033509	EBV encephalitis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	ORCID:0000-0002-0736-9199
 HP:0033510	Cutaneous horn	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0033511	Addictive substance use	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
@@ -17564,6 +17630,7 @@ HP:0034008	Opto-chiasmatic atrophy	is_observable_through	MAXO:0010316	brain CT	O
 HP:0034009	Pelvic lipomatosis	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0034010	Increased megakaryocyte colony forming unit count	is_observable_through	MAXO:0035073	megakaryocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0034011	Reduced progressive sperm motility	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	ORCID:0000-0002-0736-9199
+HP:0034011	Reduced progressive sperm motility	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	0000-0002-0736-9199
 HP:0034012	Palmoplantar hypohidrosis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0034013	Curvilinear pericallosal lipoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0034014	Tubulonodular pericallosal lipoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -18294,6 +18361,7 @@ HP:0034598	Elevated urinary creatine level	is_observable_through	MAXO:0000789	ur
 HP:0034599	Decreased circulating biotin concentration	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0034600	Elevated circulating thrombopoietin concentration	is_observable_through	MAXO:0035005	circulating hormone measurement	ORCID:0000-0002-0736-9199
 HP:0034600	Elevated circulating thrombopoietin concentration	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
+HP:0034601	Decreased circulating C1q concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0034601	Decreased circulating C1q concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0034602	Decreased circulating apolipoprotein A-II concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0034602	Decreased circulating apolipoprotein A-II concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
@@ -18412,13 +18480,17 @@ HP:0034701	Corneal amyloidosis	is_observable_through	MAXO:0000973	slit-lamp exam
 HP:0034702	Abnormal keratinocyte morphology	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:0034704	Parotid gland adenocarcinoma	is_observable_through	MAXO:0001272	clinical fine needle aspiration biopsy	ORCID:0000-0002-0736-9199
 HP:0034706	Reduced hepatic D-glycerate kinase activity	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:0034707	Lymph-node hemophagocytosis	is_observable_through	MAXO:0000381	biopsy of lymph node	0000-0002-0736-9199
 HP:0034709	Uterine adenofibroma	is_observable_through	MAXO:0000334	uterine biopsy	ORCID:0000-0002-0736-9199
 HP:0034710	Pulmonary hamartoma	is_observable_through	MAXO:0010317	chest CT	ORCID:0000-0002-0736-9199
 HP:0034710	Pulmonary hamartoma	is_observable_through	MAXO:0010356	chest radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0034711	Peripheral axonal distension	is_observable_through	MAXO:0035087	biopsy of peripheral nerve	ORCID:0000-0002-0736-9199
 HP:0034712	Decreased circulating alpha-mannosidase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:0034713	Abnormal hepatocyte morphology	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
+HP:0034714	Hepatic melanin-like lysosomal pigmentation	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:0034715	Reduced uroporphyrinogen decarboxylase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0034716	Reduced heme oxygenase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:0034718	Vacuolated hepatocytes	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:0034720	Self-healing squamous epithelioma	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:0034720	Self-healing squamous epithelioma	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0034721	Elevated circulating pristanic acid concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
@@ -18453,6 +18525,8 @@ HP:0034750	Supraclavicular lymphadenopathy	is_observable_through	MAXO:0000487	cl
 HP:0034751	Inguinal lymphadenopathy	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0034752	Axillary lymphadenopathy	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0034753	Positive Murphy sign	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
+HP:0034754	Bilious emesis	is_observable_through	MAXO:0000487	clinical assessment	0000-0002-0736-9199
+HP:0034754	Bilious emesis	is_observable_through	MAXO:0000574	medical history taking	0000-0002-0736-9199
 HP:0034761	Neurofibroma by anatomical location	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0034762	Tongue neurofibroma	is_observable_through	MAXO:0000412	biopsy of tongue	0000-0002-0736-9199
 HP:0034762	Tongue neurofibroma	is_observable_through	MAXO:0000487	clinical assessment	0000-0002-0736-9199
@@ -18480,12 +18554,19 @@ HP:0034775	Abnormal blink rate	is_observable_through	MAXO:0000703	ophthalmologis
 HP:0034776	Elevated blink rate	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0034777	Purulent sputum	is_observable_through	MAXO:0001462	diagnostic procedure of sputum	ORCID:0000-0002-0736-9199
 HP:0034782	Obstipation	is_observable_through	MAXO:0000792	abdominal examination	ORCID:0000-0002-0736-9199
+HP:0034783	Posttussive emesis	is_observable_through	MAXO:0000487	clinical assessment	0000-0002-0736-9199
+HP:0034783	Posttussive emesis	is_observable_through	MAXO:0000574	medical history taking	0000-0002-0736-9199
 HP:0034788	Pericardial friction rub	is_observable_through	MAXO:0035120	cardiac auscultation	ORCID:0000-0002-0736-9199
 HP:0034790	Abnormal muscle succinate dehydrogenase staining	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0034791	Increased muscle succinate dehydrogenase staining	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0034792	Decreased muscle succinate dehydrogenase staining	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0034793	Small intestinal hamartoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0034796	Cardiomyocyte hyaline bodies	is_observable_through	MAXO:0000366	biopsy of heart	ORCID:0000-0002-0736-9199
+HP:0034797	Hepatic hemophagocytosis	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
+HP:0034798	CSF hemophagocytosis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
+HP:0034799	Splenic hemophagocytosis	is_observable_through	MAXO:0000405	biopsy of spleen	0000-0002-0736-9199
+HP:0034800	Urinary bladder granulomatosis	is_observable_through	MAXO:0000419	biopsy of bladder	0000-0002-0736-9199
+HP:0034800	Urinary bladder granulomatosis	is_observable_through	MAXO:0001185	cystoscopy	0000-0002-0736-9199
 HP:0034801	Epidermal necrosis	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:0034803	Hemolacria	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0034804	Corneal foreign body sensation	is_observable_through	MAXO:0000973	slit-lamp examination	ORCID:0000-0002-0736-9199
@@ -18493,11 +18574,14 @@ HP:0034805	Buttock pain	is_observable_through	MAXO:0000527	physical examination	
 HP:0034806	Vaginal foreign body sensation	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0034807	Paroxysmal nocturnal dyspnea	is_observable_through	MAXO:0000574	medical history taking	ORCID:0000-0002-0736-9199
 HP:0034808	Eyelid pain	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
+HP:0034809	Abnormal sperm physiology	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	0000-0002-0736-9199
 HP:0034819	Iris nodule	is_observable_through	MAXO:0000973	slit-lamp examination	ORCID:0000-0002-0736-9199
 HP:0034820	Koeppe nodules	is_observable_through	MAXO:0000973	slit-lamp examination	ORCID:0000-0002-0736-9199
 HP:0034821	Bussaca nodules	is_observable_through	MAXO:0000973	slit-lamp examination	ORCID:0000-0002-0736-9199
 HP:0034822	Abnormal CSF ion concentration	is_observable_through	MAXO:0020036	cerebrospinal fluid ion measurement	0000-0002-0736-9199
 HP:0034823	Decreased CSF copper concentration	is_observable_through	MAXO:0020036	cerebrospinal fluid ion measurement	0000-0002-0736-9199
+HP:0034824	Diffuse pulmonary lymphoid hyperplasia	is_observable_through	MAXO:0000380	biopsy of lung	0000-0002-0736-9199
+HP:0034824	Diffuse pulmonary lymphoid hyperplasia	is_observable_through	MAXO:0035024	high-resolution pulmonary computed tomography	0000-0002-0736-9199
 HP:0034828	Reduced muscle laminin alpha-2 chain staining	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0034829	Adrenal cortical sclerosis	is_observable_through	MAXO:0000329	biopsy of adrenal cortex	ORCID:0000-0002-0736-9199
 HP:0034830	Reduced hepatic fructose-1,6-phosphate aldolase activity	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
@@ -18517,6 +18601,10 @@ HP:0034837	Absent dermal elastic fibers	is_observable_through	MAXO:0000423	biops
 HP:0034839	Lymphoid hyperplasia	is_observable_through	MAXO:0000137	positron emission tomography procedure	ORCID:0000-0002-0736-9199
 HP:0034839	Lymphoid hyperplasia	is_observable_through	MAXO:0000381	biopsy of lymph node	ORCID:0000-0002-0736-9199
 HP:0034840	Absence of epidermal lamellar bodies	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
+HP:0034841	Gastrointestinal granulomatosis	is_observable_through	MAXO:0000369	biopsy of intestine	0000-0002-0736-9199
+HP:0034841	Gastrointestinal granulomatosis	is_observable_through	MAXO:0000406	biopsy of stomach	0000-0002-0736-9199
+HP:0034841	Gastrointestinal granulomatosis	is_observable_through	MAXO:0001184	colonoscopy	0000-0002-0736-9199
+HP:0034841	Gastrointestinal granulomatosis	is_observable_through	MAXO:0001193	esophagogastroduodenoscopy	0000-0002-0736-9199
 HP:0034843	Ureteral hamartoma	is_observable_through	MAXO:0035083	CT urogram	ORCID:0000-0002-0736-9199
 HP:0034858	Abnormal leukocyte enzyme concentration or activity	is_observable_through	MAXO:0035018	leukocyte enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0034859	Reduced tissue beta-glucuronidase activity	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
@@ -18645,6 +18733,7 @@ HP:0034999	Intracellular accumulation of collagen VII	is_observable_through	MAXO
 HP:0035000	Reduced reticular lamina anchoring fibril density	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:0035001	Reduced lamina lucida anchoring filament density	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:0035005	Reduced hepatic alanine-glyoxylate aminotransferase activity	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:0035006	Hepatic sinusoidal dilatation	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:0035015	Elevated circulating short-chain acylcarnitine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0035016	Elevated circulating C4-acylcarnitine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:0035017	Elevated circulating medium-chain acylcarnitine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
@@ -19221,7 +19310,10 @@ HP:0045039	Osteolysis involving bones of the upper limbs	is_observable_through	M
 HP:0045040	Abnormal circulating lactate dehydrogenase concentration	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0045041	Reduced circulating lactate dehydrogenase concentration	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0045042	Decreased circulating complement C4 concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0045042	Decreased circulating complement C4 concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
+HP:0045043	Decreased circulating complement C4a concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0045043	Decreased circulating complement C4a concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
+HP:0045044	Decreased circulating complement C4b concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:0045044	Decreased circulating complement C4b concentration	is_observable_through	MAXO:0035076	complement assay	ORCID:0000-0002-0736-9199
 HP:0045045	Elevated circulating fatty acylcarnitine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0045045	Elevated circulating fatty acylcarnitine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
@@ -20830,41 +20922,53 @@ HP:0410373	Abnormal naive CD4+ T cell proportion	is_observable_through	MAXO:0001
 HP:0410373	Abnormal naive CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410374	Abnormal naive CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410374	Abnormal naive CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410374	Abnormal naive CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410375	Increased naive CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410375	Increased naive CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410376	Increased naive CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410376	Increased naive CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410376	Increased naive CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410377	Decreased naive CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410377	Decreased naive CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410377	Decreased naive CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410378	Decreased naive CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410378	Decreased naive CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410379	Abnormal memory CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410379	Abnormal memory CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410380	Abnormal memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410380	Abnormal memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410380	Abnormal memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410383	Abnormal effector memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0410383	Abnormal effector memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410383	Abnormal effector memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410384	Abnormal central memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0410384	Abnormal central memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410384	Abnormal central memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410385	Decreased memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410385	Decreased memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410385	Decreased memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410386	Decreased CD4+ memory T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410386	Decreased CD4+ memory T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410388	Decreased central memory CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410388	Decreased central memory CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410389	Decreased central memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410389	Decreased central memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410389	Decreased central memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410390	Decreased effector memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0410390	Decreased effector memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410390	Decreased effector memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410391	Increased memory CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410391	Increased memory CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410392	Increased memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410392	Increased memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0410392	Increased memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410393	Increased central memory CD4+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0410393	Increased central memory CD4+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410395	Increased effector memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0410395	Increased effector memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410395	Increased effector memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410396	Increased central memory CD8+ T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0410396	Increased central memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0410396	Increased central memory CD8+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0410397	Bronchiolectasis	is_observable_through	MAXO:0001183	bronchoscopy	ORCID:0000-0002-0736-9199
 HP:0410399	Positive blood lead test	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -21363,7 +21467,9 @@ HP:0500259	Abnormal oxygen level in cord blood	is_observable_through	MAXO:003502
 HP:0500262	Atrichia	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0500265	Increased CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0500265	Increased CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:0500265	Increased CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0500266	Decreased CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
+HP:0500266	Decreased CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:0500266	Decreased CD8+ TEMRA T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
 HP:0500269	Abnormal gamma-delta T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:0500269	Abnormal gamma-delta T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
@@ -21436,6 +21542,10 @@ HP:3000048	Abnormal great auricular nerve morphology	is_observable_through	MAXO:
 HP:3000050	Abnormal odontoid tissue morphology	is_observable_through	MAXO:0035085	cervical spine radiography	ORCID:0000-0002-0736-9199
 HP:3000051	Abnormal hyoglossus muscle morphology	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:3000052	Abnormal hyoid bone morphology	is_observable_through	MAXO:0010355	neck radiograph procedure	ORCID:0000-0002-0736-9199
+HP:3000053	Abnormal hypopharynx morphology	is_observable_through	MAXO:0000706	otolaryngologist evaluation	0000-0002-0736-9199
+HP:3000053	Abnormal hypopharynx morphology	is_observable_through	MAXO:0001189	laryngoscopy	0000-0002-0736-9199
+HP:3000053	Abnormal hypopharynx morphology	is_observable_through	MAXO:0010315	neck CT	0000-0002-0736-9199
+HP:3000053	Abnormal hypopharynx morphology	is_observable_through	MAXO:0035082	barium swallow radiograph procedure	0000-0002-0736-9199
 HP:3000054	Abnormal inferior alveolar artery morphology	is_observable_through	MAXO:0010319	CT angiogram	ORCID:0000-0002-0736-9199
 HP:3000054	Abnormal inferior alveolar artery morphology	is_observable_through	MAXO:0035088	magnetic resonance angiography procedure	ORCID:0000-0002-0736-9199
 HP:3000055	Abnormality of inferior alveolar nerve	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -21522,6 +21632,7 @@ HP:4000037	Congenital hydrocele	is_observable_through	MAXO:0000487	clinical asse
 HP:4000038	Infantile hydrocele	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:4000039	Decreased mucosal-associated invariant T cell proportion	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:4000039	Decreased mucosal-associated invariant T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	ORCID:0000-0002-0736-9199
+HP:4000039	Decreased mucosal-associated invariant T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:4000041	AA amyloidosis	is_observable_through	MAXO:0000565	serum amyloid A biomarker assessment	ORCID:0000-0002-0736-9199
 HP:4000054	Exanthem	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:4000055	Intestinal inflammation	is_observable_through	MAXO:0000369	biopsy of intestine	0000-0002-0736-9199
@@ -21558,6 +21669,7 @@ HP:4000088	Facial expressions that do not match the context	is_observable_throug
 HP:4000089	Abnormal quality of facial expression	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:4000090	Abnormal gesture use	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:4000092	Poor conversational reciprocity	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
+HP:4000093	Ectopic tooth eruption	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:4000094	Corpus cavernosum hypoplasia	is_observable_through	MAXO:0000722	urologist evaluation	ORCID:0000-0002-0736-9199
 HP:4000095	Elevated circulating thymine concentration	is_observable_through	MAXO:0000566	clinical chemistry assessment	ORCID:0000-0002-0736-9199
 HP:4000095	Elevated circulating thymine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
@@ -21587,6 +21699,7 @@ HP:4000165	Decreased circulating plasmalogen concentration	is_observable_through
 HP:4000165	Decreased circulating plasmalogen concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:4000166	Post-vaccination varicella zoster virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	ORCID:0000-0002-0736-9199
 HP:4000166	Post-vaccination varicella zoster virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:4000168	Shark teeth	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:4000170	Anti-platelet antigen antibody positivity	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
 HP:4000171	Anti-voltage-gated potassium channel antibody positivity	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
 HP:4000183	Abnormal erythrocyte adenosine triphosphate concentration	is_observable_through	MAXO:0020013	erythrocyte metabolite measurement	0000-0002-0736-9199
@@ -21730,10 +21843,13 @@ HP:5200018	Stereotypic upper-extremity movements	is_observable_through	MAXO:0000
 HP:5200019	Stereotypic whole-body movements	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200021	Reduced social insight	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200022	Reduced awareness of convention	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
+HP:5200023	Abnormal HLA-DR+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:5200024	Abnormal relationship	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200027	Infrequent social initiations	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200029	Social disinhibition	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200030	Diminished integration of verbal and non-verbal communicative behavior	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
+HP:5200033	Increased HLA-DR+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
+HP:5200034	Decreased HLA-DR+ T cell proportion	is_observable_through	MAXO:0035055	flow cytometry procedure	0000-0002-0736-9199
 HP:5200038	Bradylalia	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200039	Excessively loud speech	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:5200040	Excessively quiet speech	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
@@ -21977,6 +22093,7 @@ HP:5210027	Recurrent Actinomyces infection	is_observable_through	MAXO:0009054	im
 HP:5210028	Unusual Clostridium infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210029	Severe Clostridium infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210030	Recurrent Clostridium infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210036	Decreased circulating specific Haemophilus influenzae type b antibody concentration	is_observable_through	MAXO:0020029	antibody titer measurement	0000-0002-0736-9199
 HP:5210037	Unusual Shigella infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210038	Severe Shigella infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210039	Recurrent Shigella infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
@@ -22054,6 +22171,8 @@ HP:5210103	Cytomegalovirus hepatitis	is_observable_through	MAXO:0009054	immunolo
 HP:5210103	Cytomegalovirus hepatitis	is_observable_through	MAXO:0010200	abdominal ultrasonography	0000-0002-0736-9199
 HP:5210103	Cytomegalovirus hepatitis	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:5210103	Cytomegalovirus hepatitis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
+HP:5210104	Unusual BK virus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210104	Unusual BK virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210105	Unusual Cryptococcus infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210105	Unusual Cryptococcus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210106	Recurrent Cryptococcus infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
@@ -22078,11 +22197,17 @@ HP:5210109	Chronic hepatitis due to Cryptococcus	is_observable_through	MAXO:0010
 HP:5210109	Chronic hepatitis due to Cryptococcus	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
 HP:5210110	Unusual mycobacterial infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210111	Tuberculosis infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210112	Disseminated tuberculosis infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210112	Disseminated tuberculosis infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210113	Recurrent tuberculosis infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210113	Recurrent tuberculosis infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210114	Tuberculous osteomyelitis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210114	Tuberculous osteomyelitis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210115	Non-tuberculous mycobacterial infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210116	Unusual VZV infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210116	Unusual VZV infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210117	Recurrent non-tuberculous mycobacterial infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210117	Recurrent non-tuberculous mycobacterial infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210118	Opportunistic mycobacterial infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210118	Opportunistic mycobacterial infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210119	Unusual Cryptosporidium infection	is_observable_through	MAXO:0000369	biopsy of intestine	0000-0002-0736-9199
@@ -22162,6 +22287,10 @@ HP:5210141	Fungal sepsis	is_observable_through	MAXO:0035036	blood culture proced
 HP:5210142	Viral sepsis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210142	Viral sepsis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210143	Mycobacterial sepsis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210144	Pneumonia with consolidation	is_observable_through	MAXO:0000428	MRI of the chest	0000-0002-0736-9199
+HP:5210144	Pneumonia with consolidation	is_observable_through	MAXO:0000693	pulmonologist evaluation	0000-0002-0736-9199
+HP:5210144	Pneumonia with consolidation	is_observable_through	MAXO:0010317	chest CT	0000-0002-0736-9199
+HP:5210144	Pneumonia with consolidation	is_observable_through	MAXO:0010356	chest radiograph procedure	0000-0002-0736-9199
 HP:5210146	Unusual cytomegalovirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210146	Unusual cytomegalovirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210147	Unusual pleural empyema	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
@@ -22359,6 +22488,10 @@ HP:5210190	Unusual bacterial cholangitis	is_observable_through	MAXO:0010200	abdo
 HP:5210190	Unusual bacterial cholangitis	is_observable_through	MAXO:0010361	cholangiography procedure	0000-0002-0736-9199
 HP:5210190	Unusual bacterial cholangitis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
 HP:5210190	Unusual bacterial cholangitis	is_observable_through	MAXO:0035049	endoscopic retrograde cholangiopancreatography	0000-0002-0736-9199
+HP:5210192	Unusual hemorrhagic cystitis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
+HP:5210192	Unusual hemorrhagic cystitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210192	Unusual hemorrhagic cystitis	is_observable_through	MAXO:0001185	cystoscopy	0000-0002-0736-9199
+HP:5210192	Unusual hemorrhagic cystitis	is_observable_through	MAXO:0010215	bladder ultrasonography	0000-0002-0736-9199
 HP:5210193	Unusual fungal cystitis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210193	Unusual fungal cystitis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210194	Unusual bacterial cystitis	is_observable_through	MAXO:0001185	cystoscopy	0000-0002-0736-9199
@@ -22366,9 +22499,27 @@ HP:5210196	Unusual kidney abscess	is_observable_through	MAXO:0000426	MRI of the 
 HP:5210196	Unusual kidney abscess	is_observable_through	MAXO:0010217	renal ultrasonography	0000-0002-0736-9199
 HP:5210196	Unusual kidney abscess	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:5210196	Unusual kidney abscess	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
+HP:5210197	Bacterial kidney abscess	is_observable_through	MAXO:0000426	MRI of the abdomen	0000-0002-0736-9199
+HP:5210197	Bacterial kidney abscess	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
+HP:5210197	Bacterial kidney abscess	is_observable_through	MAXO:0010217	renal ultrasonography	0000-0002-0736-9199
+HP:5210197	Bacterial kidney abscess	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
+HP:5210197	Bacterial kidney abscess	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
+HP:5210198	Fungal kidney abscess	is_observable_through	MAXO:0000426	MRI of the abdomen	0000-0002-0736-9199
+HP:5210198	Fungal kidney abscess	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
+HP:5210198	Fungal kidney abscess	is_observable_through	MAXO:0010217	renal ultrasonography	0000-0002-0736-9199
+HP:5210198	Fungal kidney abscess	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
+HP:5210198	Fungal kidney abscess	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
+HP:5210199	Parasitic kidney abscess	is_observable_through	MAXO:0000426	MRI of the abdomen	0000-0002-0736-9199
+HP:5210199	Parasitic kidney abscess	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210199	Parasitic kidney abscess	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210199	Parasitic kidney abscess	is_observable_through	MAXO:0010217	renal ultrasonography	0000-0002-0736-9199
+HP:5210199	Parasitic kidney abscess	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:5210200	Unusual vaginal infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210200	Unusual vaginal infection	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	0000-0002-0736-9199
 HP:5210200	Unusual vaginal infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210202	Unusual viral vaginal infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210202	Unusual viral vaginal infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210202	Unusual viral vaginal infection	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	0000-0002-0736-9199
 HP:5210203	Unusual fungal vaginal infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210203	Unusual fungal vaginal infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210205	Unusual bacterial osteomyelitis	is_observable_through	MAXO:0000337	biopsy of bone tissue	0000-0002-0736-9199
@@ -22378,12 +22529,16 @@ HP:5210205	Unusual bacterial osteomyelitis	is_observable_through	MAXO:0000690	in
 HP:5210205	Unusual bacterial osteomyelitis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
 HP:5210206	Unusual fungal osteomyelitis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210206	Unusual fungal osteomyelitis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210207	Unusual infectious arthritis	is_observable_through	MAXO:0010207	musculoskeletal ultrasonography	0000-0002-0736-9199
+HP:5210207	Unusual infectious arthritis	is_observable_through	MAXO:0020039	synovial fluid analysis	0000-0002-0736-9199
+HP:5210207	Unusual infectious arthritis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
 HP:5210208	Unusual bacterial arthritis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210208	Unusual bacterial arthritis	is_observable_through	MAXO:0010207	musculoskeletal ultrasonography	0000-0002-0736-9199
 HP:5210208	Unusual bacterial arthritis	is_observable_through	MAXO:0020039	synovial fluid analysis	0000-0002-0736-9199
 HP:5210208	Unusual bacterial arthritis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
 HP:5210209	Unusual fungal arthritis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210209	Unusual fungal arthritis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210209	Unusual fungal arthritis	is_observable_through	MAXO:0020039	synovial fluid analysis	0000-0002-0736-9199
 HP:5210210	Unusual mycobacterial arthritis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210210	Unusual mycobacterial arthritis	is_observable_through	MAXO:0001182	arthroscopy	0000-0002-0736-9199
 HP:5210210	Unusual mycobacterial arthritis	is_observable_through	MAXO:0020039	synovial fluid analysis	0000-0002-0736-9199
@@ -22415,6 +22570,7 @@ HP:5210216	Viral meningitis	is_observable_through	MAXO:0000588	clinical nucleic 
 HP:5210216	Viral meningitis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
 HP:5210216	Viral meningitis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210216	Viral meningitis	is_observable_through	MAXO:0000716	neurologist evaluation	0000-0002-0736-9199
+HP:5210216	Viral meningitis	is_observable_through	MAXO:0020034	contrast-enhanced magnetic resonance imaging procedure	0000-0002-0736-9199
 HP:5210216	Viral meningitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
 HP:5210217	Bacterial meningitis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210217	Bacterial meningitis	is_observable_through	MAXO:0000716	neurologist evaluation	0000-0002-0736-9199
@@ -22479,10 +22635,12 @@ HP:5210231	Bacterial cellulitis	is_observable_through	MAXO:0010307	skin swab col
 HP:5210232	Unusual viral skin infection	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:5210232	Unusual viral skin infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210232	Unusual viral skin infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210233	Unusual HSV skin infection	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:5210234	Unusual parasitic skin infection	is_observable_through	MAXO:0000423	biopsy of skin	0000-0002-0736-9199
 HP:5210234	Unusual parasitic skin infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210234	Unusual parasitic skin infection	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:5210234	Unusual parasitic skin infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210235	Unusual VZV skin infection	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:5210236	Unusual fungal skin infection	is_observable_through	MAXO:0000423	biopsy of skin	0000-0002-0736-9199
 HP:5210236	Unusual fungal skin infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210236	Unusual fungal skin infection	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
@@ -22518,6 +22676,8 @@ HP:5210252	Unusual oral thrush	is_observable_through	MAXO:0000585	microbial cult
 HP:5210252	Unusual oral thrush	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210253	Severe oral thrush	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210253	Severe oral thrush	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210255	Severe otitis media	is_observable_through	MAXO:0000706	otolaryngologist evaluation	0000-0002-0736-9199
+HP:5210255	Severe otitis media	is_observable_through	MAXO:0001198	otoscopy	0000-0002-0736-9199
 HP:5210258	Unusual conjunctivitis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210258	Unusual conjunctivitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210258	Unusual conjunctivitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
@@ -22534,6 +22694,24 @@ HP:5210263	Recurrent keratitis	is_observable_through	MAXO:0000585	microbial cult
 HP:5210263	Recurrent keratitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210263	Recurrent keratitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
 HP:5210263	Recurrent keratitis	is_observable_through	MAXO:0000973	slit-lamp examination	0000-0002-0736-9199
+HP:5210264	Unusual retinitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210264	Unusual retinitis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210264	Unusual retinitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
+HP:5210264	Unusual retinitis	is_observable_through	MAXO:0000969	optical coherence tomography	0000-0002-0736-9199
+HP:5210264	Unusual retinitis	is_observable_through	MAXO:0035003	fluorescein angiography	0000-0002-0736-9199
+HP:5210264	Unusual retinitis	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
+HP:5210265	Severe retinitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210265	Severe retinitis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210265	Severe retinitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
+HP:5210265	Severe retinitis	is_observable_through	MAXO:0000969	optical coherence tomography	0000-0002-0736-9199
+HP:5210265	Severe retinitis	is_observable_through	MAXO:0035003	fluorescein angiography	0000-0002-0736-9199
+HP:5210265	Severe retinitis	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
+HP:5210266	Recurrent retinitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210266	Recurrent retinitis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210266	Recurrent retinitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
+HP:5210266	Recurrent retinitis	is_observable_through	MAXO:0000969	optical coherence tomography	0000-0002-0736-9199
+HP:5210266	Recurrent retinitis	is_observable_through	MAXO:0035003	fluorescein angiography	0000-0002-0736-9199
+HP:5210266	Recurrent retinitis	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
 HP:5210276	Unusual mycobacterial osteomyelitis	is_observable_through	MAXO:0000337	biopsy of bone tissue	0000-0002-0736-9199
 HP:5210276	Unusual mycobacterial osteomyelitis	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210276	Unusual mycobacterial osteomyelitis	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
@@ -22553,11 +22731,24 @@ HP:5210280	Unusual oral cavity infection	is_observable_through	MAXO:0000585	micr
 HP:5210280	Unusual oral cavity infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210280	Unusual oral cavity infection	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:5210281	Post-vaccination mumps	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210282	Cytomegalovirus retinitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210282	Cytomegalovirus retinitis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210282	Cytomegalovirus retinitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
+HP:5210282	Cytomegalovirus retinitis	is_observable_through	MAXO:0000969	optical coherence tomography	0000-0002-0736-9199
+HP:5210282	Cytomegalovirus retinitis	is_observable_through	MAXO:0035003	fluorescein angiography	0000-0002-0736-9199
+HP:5210282	Cytomegalovirus retinitis	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
 HP:5210283	Cytomegalovirus pneumonitis	is_observable_through	MAXO:0000380	biopsy of lung	0000-0002-0736-9199
 HP:5210283	Cytomegalovirus pneumonitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210283	Cytomegalovirus pneumonitis	is_observable_through	MAXO:0010317	chest CT	0000-0002-0736-9199
+HP:5210284	Cytomegalovirus encephalitis	is_observable_through	MAXO:0000338	biopsy of brain	0000-0002-0736-9199
+HP:5210284	Cytomegalovirus encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
+HP:5210284	Cytomegalovirus encephalitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210284	Cytomegalovirus encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
 HP:5210286	Unusual EBV infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210286	Unusual EBV infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210288	EBV-driven HLH	is_observable_through	MAXO:0000336	biopsy of bone marrow	0000-0002-0736-9199
+HP:5210288	EBV-driven HLH	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210288	EBV-driven HLH	is_observable_through	MAXO:0000752	bone marrow aspiration	0000-0002-0736-9199
 HP:5210290	Disseminated herpes simplex virus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210290	Disseminated herpes simplex virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210291	Recurrent herpes simplex virus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
@@ -22576,17 +22767,36 @@ HP:5210295	Adenovirus hepatitis	is_observable_through	MAXO:0009054	immunologist 
 HP:5210295	Adenovirus hepatitis	is_observable_through	MAXO:0010200	abdominal ultrasonography	0000-0002-0736-9199
 HP:5210295	Adenovirus hepatitis	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:5210295	Adenovirus hepatitis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
+HP:5210296	Adenovirus encephalitis	is_observable_through	MAXO:0000338	biopsy of brain	0000-0002-0736-9199
+HP:5210296	Adenovirus encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
+HP:5210296	Adenovirus encephalitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210296	Adenovirus encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
 HP:5210297	Adenovirus pneumonitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210297	Adenovirus pneumonitis	is_observable_through	MAXO:0000693	pulmonologist evaluation	0000-0002-0736-9199
 HP:5210297	Adenovirus pneumonitis	is_observable_through	MAXO:0010317	chest CT	0000-0002-0736-9199
+HP:5210298	Recurrent chickenpox infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210298	Recurrent chickenpox infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210299	Severe chickenpox infection	is_observable_through	MAXO:0000487	clinical assessment	0000-0002-0736-9199
+HP:5210299	Severe chickenpox infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210301	VZV encephalitis	is_observable_through	MAXO:0000338	biopsy of brain	0000-0002-0736-9199
+HP:5210301	VZV encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
+HP:5210301	VZV encephalitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210301	VZV encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
 HP:5210302	VZV pneumonitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210302	VZV pneumonitis	is_observable_through	MAXO:0010317	chest CT	0000-0002-0736-9199
 HP:5210302	VZV pneumonitis	is_observable_through	MAXO:0010356	chest radiograph procedure	0000-0002-0736-9199
 HP:5210303	Unusual warts	is_observable_through	MAXO:0000423	biopsy of skin	0000-0002-0736-9199
 HP:5210303	Unusual warts	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:5210303	Unusual warts	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210304	Disseminated warts	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
+HP:5210305	Recurrent warts	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
+HP:5210306	Chronic warts	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
+HP:5210309	Persistent molluscum infection	is_observable_through	MAXO:0000423	biopsy of skin	0000-0002-0736-9199
+HP:5210309	Persistent molluscum infection	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
 HP:5210310	Unusual norovirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210310	Unusual norovirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210312	Chronic norovirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210312	Chronic norovirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210313	Unusual Aichi virus hepatitis	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:5210313	Unusual Aichi virus hepatitis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210313	Unusual Aichi virus hepatitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
@@ -22610,17 +22820,39 @@ HP:5210320	Unusual influenza infection	is_observable_through	MAXO:0009054	immuno
 HP:5210321	Persitent influenza viremia	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210323	Unusual parainfluenza infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210323	Unusual parainfluenza infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210325	Recurrent parainfluenza virus infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210325	Recurrent parainfluenza virus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210325	Recurrent parainfluenza virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210326	Chronic SARS-CoV-2 infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210326	Chronic SARS-CoV-2 infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210328	Severe seasonal coronavirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210328	Severe seasonal coronavirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210329	Chronic seasonal coronavirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210329	Chronic seasonal coronavirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210330	Unusual HHV6 infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210330	Unusual HHV6 infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210331	Unusual HHV8 infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210331	Unusual HHV8 infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210332	BK virus nephropathy	is_observable_through	MAXO:0000143	urine cytology examination	0000-0002-0736-9199
 HP:5210332	BK virus nephropathy	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210332	BK virus nephropathy	is_observable_through	MAXO:0001121	biopsy of kidney	0000-0002-0736-9199
+HP:5210333	BK virus encephalitis	is_observable_through	MAXO:0000338	biopsy of brain	0000-0002-0736-9199
+HP:5210333	BK virus encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
+HP:5210333	BK virus encephalitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210333	BK virus encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
+HP:5210334	Unusual JC virus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210334	Unusual JC virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210335	JC nephropathy	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
 HP:5210335	JC nephropathy	is_observable_through	MAXO:0001121	biopsy of kidney	0000-0002-0736-9199
+HP:5210336	JC encephalitis	is_observable_through	MAXO:0000338	biopsy of brain	0000-0002-0736-9199
+HP:5210336	JC encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
+HP:5210336	JC encephalitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210336	JC encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
+HP:5210337	Infectious granulomatosis	is_observable_through	MAXO:0000144	histological examination	0000-0002-0736-9199
+HP:5210337	Infectious granulomatosis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
+HP:5210337	Infectious granulomatosis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210337	Infectious granulomatosis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210338	Non-infectious granulomatosis	is_observable_through	MAXO:0000144	histological examination	0000-0002-0736-9199
 HP:5210342	Granulomatous lymphadenopathy	is_observable_through	MAXO:0000381	biopsy of lymph node	0000-0002-0736-9199
 HP:5210342	Granulomatous lymphadenopathy	is_observable_through	MAXO:0010206	lymph node ultrasonography	0000-0002-0736-9199
 HP:5210342	Granulomatous lymphadenopathy	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
@@ -22632,6 +22864,8 @@ HP:5210344	Granulomatous synovitis	is_observable_through	MAXO:0010207	musculoske
 HP:5210345	Granulomatous uveitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
 HP:5210345	Granulomatous uveitis	is_observable_through	MAXO:0000973	slit-lamp examination	0000-0002-0736-9199
 HP:5210345	Granulomatous uveitis	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
+HP:5210346	Granulomatous gingivitis	is_observable_through	MAXO:0000385	biopsy of mouth	0000-0002-0736-9199
+HP:5210346	Granulomatous gingivitis	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:5210348	Unusual Burkholderia pseudomallei infection	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210349	Unusual coagulase-negative Staphylococcus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210350	Recurrent coagulase-negative Staphylococcus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
@@ -22645,8 +22879,18 @@ HP:5210357	Severe Enterococcus faecium infection	is_observable_through	MAXO:0009
 HP:5210358	Unusual Viridans Streptococci infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210359	Endocarditis caused by Streptococcus viridans infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210360	Liver abscess due to Streptococcus viridans	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210361	Unusual Mycobacterium abscessus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210361	Unusual Mycobacterium abscessus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210364	Unusual Mycobacterium avium complex infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210364	Unusual Mycobacterium avium complex infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210367	Unusual Mycoplasma infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210367	Unusual Mycoplasma infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210368	Recurrent Mycoplasma infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210368	Recurrent Mycoplasma infection	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210368	Recurrent Mycoplasma infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210369	Severe Mycoplasma infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210369	Severe Mycoplasma infection	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210369	Severe Mycoplasma infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210370	Unusual Ureaplasma infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210370	Unusual Ureaplasma infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210371	Pulmonary cryptococcosis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
@@ -22698,11 +22942,37 @@ HP:5210394	HSV hepatitis	is_observable_through	MAXO:0009054	immunologist evaluat
 HP:5210394	HSV hepatitis	is_observable_through	MAXO:0010200	abdominal ultrasonography	0000-0002-0736-9199
 HP:5210394	HSV hepatitis	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:5210394	HSV hepatitis	is_observable_through	MAXO:0035036	blood culture procedure	0000-0002-0736-9199
+HP:5210395	VZV meningitis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210395	VZV meningitis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:5210395	VZV meningitis	is_observable_through	MAXO:0020034	contrast-enhanced magnetic resonance imaging procedure	0000-0002-0736-9199
+HP:5210395	VZV meningitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
+HP:5210396	Giant molluscum	is_observable_through	MAXO:0000423	biopsy of skin	0000-0002-0736-9199
+HP:5210396	Giant molluscum	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
+HP:5210397	Unusual HHV7 infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210397	Unusual HHV7 infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210399	Unusual poliovirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210399	Unusual poliovirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210401	Severe rotavirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210401	Severe rotavirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210402	Unusual respiratory syncytial virus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210402	Unusual respiratory syncytial virus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210403	Severe respiratory syncytial virus infection	is_observable_through	MAXO:0000527	physical examination	0000-0002-0736-9199
+HP:5210403	Severe respiratory syncytial virus infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210403	Severe respiratory syncytial virus infection	is_observable_through	MAXO:0000617	pulse oximetry	0000-0002-0736-9199
+HP:5210403	Severe respiratory syncytial virus infection	is_observable_through	MAXO:0010356	chest radiograph procedure	0000-0002-0736-9199
+HP:5210405	Chronic rhinovirus infection	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210405	Chronic rhinovirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210406	Unusual human metapneumovirus infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
+HP:5210406	Unusual human metapneumovirus infection	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
 HP:5210407	Toxoplasma eye infection	is_observable_through	MAXO:0000690	infectious disease internist evaluation	0000-0002-0736-9199
 HP:5210407	Toxoplasma eye infection	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
 HP:5210408	BCG-associated disease	is_observable_through	MAXO:0009054	immunologist evaluation	0000-0002-0736-9199
+HP:5210411	Decreased total T cell number	is_observable_through	MAXO:0001369	T cell count	0000-0002-0736-9199
+HP:5210412	Increased total T cell number	is_observable_through	MAXO:0001369	T cell count	0000-0002-0736-9199
+HP:5210415	Decreased total CD4+ T cell number	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
+HP:5210416	Increased CD4+ T cell number	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
+HP:5210417	Increased total CD4+ T cell count	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
+HP:5210418	Decreased total CD4+ T cell count	is_observable_through	MAXO:0001368	helper T cell count	0000-0002-0736-9199
 HP:5210419	Autoimmune cytopenia	is_observable_through	MAXO:0000688	hematologist evaluation	0000-0002-0736-9199
 HP:5210419	Autoimmune cytopenia	is_observable_through	MAXO:0000752	bone marrow aspiration	0000-0002-0736-9199
 HP:5210419	Autoimmune cytopenia	is_observable_through	MAXO:0000825	reticulocyte count	0000-0002-0736-9199
@@ -22712,11 +22982,18 @@ HP:5210421	Autoimmune hepatitis	is_observable_through	MAXO:0000686	gastroenterol
 HP:5210421	Autoimmune hepatitis	is_observable_through	MAXO:0000778	liver function testing	0000-0002-0736-9199
 HP:5210421	Autoimmune hepatitis	is_observable_through	MAXO:0020029	antibody titer measurement	0000-0002-0736-9199
 HP:5210421	Autoimmune hepatitis	is_observable_through	MAXO:0035026	circulating immunoglobulin measurement	0000-0002-0736-9199
+HP:5210422	Non-infectious encephalitis	is_observable_through	MAXO:0000338	biopsy of brain	0000-0002-0736-9199
+HP:5210422	Non-infectious encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
+HP:5210422	Non-infectious encephalitis	is_observable_through	MAXO:0000716	neurologist evaluation	0000-0002-0736-9199
+HP:5210422	Non-infectious encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
 HP:5210423	Autoimmune encephalitis	is_observable_through	MAXO:0000427	MRI of the brain	0000-0002-0736-9199
 HP:5210423	Autoimmune encephalitis	is_observable_through	MAXO:0000716	neurologist evaluation	0000-0002-0736-9199
 HP:5210423	Autoimmune encephalitis	is_observable_through	MAXO:0000932	electroencephalography	0000-0002-0736-9199
 HP:5210423	Autoimmune encephalitis	is_observable_through	MAXO:0020029	antibody titer measurement	0000-0002-0736-9199
 HP:5210423	Autoimmune encephalitis	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	0000-0002-0736-9199
+HP:5210428	HSV pneumonia	is_observable_through	MAXO:0000380	biopsy of lung	0000-0002-0736-9199
+HP:5210428	HSV pneumonia	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:5210428	HSV pneumonia	is_observable_through	MAXO:0010317	chest CT	0000-0002-0736-9199
 HP:5210429	Recurrent Haemophilus influenzae conjunctivitis	is_observable_through	MAXO:0000585	microbial culture procedure	0000-0002-0736-9199
 HP:5210430	Hindfoot deformity	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:5210430	Hindfoot deformity	is_observable_through	MAXO:0000520	fetal ultrasonography	0000-0002-0736-9199
@@ -22892,6 +23169,10 @@ HP:6000216	Reduced HMG-CoA lyase activity in cultured fibroblasts	is_observable_
 HP:6000217	Reduced circulating acyl-CoA oxidase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:6000218	Reduced circulating xanthine oxidase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:6000219	Reduced methylmalonate semialdehyde dehydrogenase activity in cultured fibroblasts	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:6000220	Pharyngeal mass	is_observable_through	MAXO:0000706	otolaryngologist evaluation	0000-0002-0736-9199
+HP:6000220	Pharyngeal mass	is_observable_through	MAXO:0001189	laryngoscopy	0000-0002-0736-9199
+HP:6000220	Pharyngeal mass	is_observable_through	MAXO:0010315	neck CT	0000-0002-0736-9199
+HP:6000220	Pharyngeal mass	is_observable_through	MAXO:0035089	nasal endoscopy	0000-0002-0736-9199
 HP:6000222	Painful defecation	is_observable_through	MAXO:0035039	defecography	ORCID:0000-0002-0736-9199
 HP:6000224	Delayed passage of meconium	is_observable_through	MAXO:0035079	neonatologist evaluation	ORCID:0000-0002-0736-9199
 HP:6000225	Single second heart sound	is_observable_through	MAXO:0035120	cardiac auscultation	ORCID:0000-0002-0736-9199
@@ -22909,6 +23190,7 @@ HP:6000237	Elevated circulating 3-hydroxybutyryl-carnitine concentration	is_obse
 HP:6000238	Elevated CSF 5-amino-4-imidazolecarboxyamide concentration	is_observable_through	MAXO:0035029	cerebrospinal fluid metabolite measurement	ORCID:0000-0002-0736-9199
 HP:6000239	Elevated circulating tumor necrosis factor alpha concentration	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
 HP:6000240	Reduced circulating pyrimidine 5-prime-nucleotidase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:6000242	Decreased circulating complement component 1s concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
 HP:6000243	Decreased circulating corticosteroid-binding globulin concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
 HP:6000243	Decreased circulating corticosteroid-binding globulin concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
 HP:6000244	Decreased circulating thyroglobulin concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	0000-0002-0736-9199
@@ -22953,6 +23235,8 @@ HP:6000285	Retroperitoneal mass	is_observable_through	MAXO:0000426	MRI of the ab
 HP:6000285	Retroperitoneal mass	is_observable_through	MAXO:0001276	clinical ultrasound-guided needle biopsy	ORCID:0000-0002-0736-9199
 HP:6000285	Retroperitoneal mass	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
 HP:6000288	Deep neck abscess	is_observable_through	MAXO:0010315	neck CT	ORCID:0000-0002-0736-9199
+HP:6000290	Prevertebral space enlargement	is_observable_through	MAXO:0001308	cervical spine MRI	0000-0002-0736-9199
+HP:6000290	Prevertebral space enlargement	is_observable_through	MAXO:0010315	neck CT	0000-0002-0736-9199
 HP:6000291	Third cranial nerve thickening	is_observable_through	MAXO:0000425	MRI of the head	ORCID:0000-0002-0736-9199
 HP:6000292	Elevated tissue sphingomyelin concentration	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:6000292	Elevated tissue sphingomyelin concentration	is_observable_through	MAXO:0035023	tissue metabolite measurement	0000-0002-0736-9199
@@ -23091,6 +23375,7 @@ HP:6000447	Decreased CSF asialotransferrin to transferrin ratio	is_observable_th
 HP:6000448	Anti-desmocollin antibody positivity	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
 HP:6000456	Sleep drunkeness	is_observable_through	MAXO:0000679	sleep medicine specialist evaluation	ORCID:0000-0002-0736-9199
 HP:6000456	Sleep drunkeness	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
+HP:6000457	Mallory bodies	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:6000459	Retracted tympanic membrane	is_observable_through	MAXO:0000706	otolaryngologist evaluation	0000-0002-0736-9199
 HP:6000459	Retracted tympanic membrane	is_observable_through	MAXO:0001198	otoscopy	0000-0002-0736-9199
 HP:6000462	Anti-ADAMTS13 antibody positivity	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
@@ -23102,6 +23387,9 @@ HP:6000467	Elevated urine D-lactate level	is_observable_through	MAXO:0000789	uri
 HP:6000468	Elevated CSF alpha-ketoglutarate concentration	is_observable_through	MAXO:0035029	cerebrospinal fluid metabolite measurement	ORCID:0000-0002-0736-9199
 HP:6000469	Elevated urine 2,3-dihydroxy-2-methylbutanoic acid level	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:6000470	Fetal oral mass	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:6000471	Dilated ejaculatory duct	is_observable_through	MAXO:0000722	urologist evaluation	0000-0002-0736-9199
+HP:6000471	Dilated ejaculatory duct	is_observable_through	MAXO:0000729	transrectal ultrasonography	0000-0002-0736-9199
+HP:6000471	Dilated ejaculatory duct	is_observable_through	MAXO:0035034	pelvis MRI	0000-0002-0736-9199
 HP:6000472	Decreased Wiskott-Aldrich syndrome protein concentration in hematopoietic cells	is_observable_through	MAXO:0000336	biopsy of bone marrow	0000-0002-0736-9199
 HP:6000473	Decreased FOXP3-expressing T cell count	is_observable_through	MAXO:0001357	lymphocyte morphology measurement	ORCID:0000-0002-0736-9199
 HP:6000474	Elevated circulating complement component concentration	is_observable_through	MAXO:0035076	complement assay	0000-0002-0736-9199
@@ -23568,6 +23856,7 @@ HP:6000976	Intrahepatic inclusion bodies	is_observable_through	MAXO:0000376	biop
 HP:6000977	Muscle vacuoles	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:6000978	Nonrimmed muscle vacuoles	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:6000979	Reduced hepatic glycogen phosphorylase activity	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
+HP:6000980	Bone marrow hemophagocytosis	is_observable_through	MAXO:0000336	biopsy of bone marrow	0000-0002-0736-9199
 HP:6000981	Splenic granulomatosis	is_observable_through	MAXO:0000405	biopsy of spleen	ORCID:0000-0002-0736-9199
 HP:6000982	Immediate detumescence of penis at time of symptom onset	is_observable_through	MAXO:0000574	medical history taking	ORCID:0000-0002-0736-9199
 HP:6000986	Substantially elevated circulating ethanol concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -23604,6 +23893,7 @@ HP:6001023	Diminished long-chain-enoyl-CoA hydratase activity in cultured fibrob
 HP:6001024	Diminished acetyl-CoA C-acyltransferase activity in cultured fibroblasts	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:6001025	Pathological inclusion body	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
 HP:6001026	Reduced epidermal collagen IV alpha 5 chain staining	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
+HP:6001032	Hepatic cystine accumulation	is_observable_through	MAXO:0000376	biopsy of liver	0000-0002-0736-9199
 HP:6001033	Bone marrow cystine accumulation	is_observable_through	MAXO:0000336	biopsy of bone marrow	ORCID:0000-0002-0736-9199
 HP:6001033	Bone marrow cystine accumulation	is_observable_through	MAXO:0000752	bone marrow aspiration	ORCID:0000-0002-0736-9199
 HP:6001034	Desmoid tumor	is_observable_through	MAXO:0001271	clinical core needle biopsy	ORCID:0000-0002-0736-9199
@@ -23728,6 +24018,11 @@ HP:6001197	Wrist arthritis	is_observable_through	MAXO:0035001	hand radiography	O
 HP:6001200	Ulnar wrist pain	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:6001210	Inaccurate finger pulse oximetry oxygen saturation measurement	is_observable_through	MAXO:0000579	blood gas assessment	0000-0002-0736-9199
 HP:6001210	Inaccurate finger pulse oximetry oxygen saturation measurement	is_observable_through	MAXO:0000617	pulse oximetry	0000-0002-0736-9199
+HP:6001214	Cutaneous granulomatosis	is_observable_through	MAXO:0000423	biopsy of skin	0000-0002-0736-9199
+HP:6001214	Cutaneous granulomatosis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
+HP:6001215	Ureteric stricture	is_observable_through	MAXO:0001194	ureteroscopy	0000-0002-0736-9199
+HP:6001215	Ureteric stricture	is_observable_through	MAXO:0010217	renal ultrasonography	0000-0002-0736-9199
+HP:6001215	Ureteric stricture	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:6001216	Arteriovenous crossing sign	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
 HP:6001216	Arteriovenous crossing sign	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
 HP:6001218	Positive Legionella sputum culture	is_observable_through	MAXO:0001160	sputum specimen collection	0000-0002-0736-9199
@@ -23803,6 +24098,8 @@ HP:6001315	Elevated circulating malonyl carnitine concentration	is_observable_th
 HP:6001333	Midfoot arthritis	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:6001333	Midfoot arthritis	is_observable_through	MAXO:0035006	foot radiography	0000-0002-0736-9199
 HP:6001334	Decreased circulating reverse T3 concentration	is_observable_through	MAXO:0000835	T3 thyroid hormone test	0000-0002-0736-9199
+HP:6001336	Hairy kidney sign	is_observable_through	MAXO:0000426	MRI of the abdomen	0000-0002-0736-9199
+HP:6001336	Hairy kidney sign	is_observable_through	MAXO:0010311	abdominal CT	0000-0002-0736-9199
 HP:6001340	Positive shoulder cross-body adduction test	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:6001340	Positive shoulder cross-body adduction test	is_observable_through	MAXO:0000527	physical examination	0000-0002-0736-9199
 HP:6001340	Positive shoulder cross-body adduction test	is_observable_through	MAXO:0000704	sports medicine orthopedist evaluation	0000-0002-0736-9199
@@ -23821,6 +24118,12 @@ HP:6001366	Popeye sign	is_observable_through	MAXO:0000478	orthopedic surgeon eva
 HP:6001366	Popeye sign	is_observable_through	MAXO:0000527	physical examination	0000-0002-0736-9199
 HP:6001366	Popeye sign	is_observable_through	MAXO:0001311	MRI of the limb	0000-0002-0736-9199
 HP:6001366	Popeye sign	is_observable_through	MAXO:0010207	musculoskeletal ultrasonography	0000-0002-0736-9199
+HP:6001370	Acute retinal necrosis	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	0000-0002-0736-9199
+HP:6001370	Acute retinal necrosis	is_observable_through	MAXO:0000609	serology testing	0000-0002-0736-9199
+HP:6001370	Acute retinal necrosis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	0000-0002-0736-9199
+HP:6001370	Acute retinal necrosis	is_observable_through	MAXO:0000969	optical coherence tomography	0000-0002-0736-9199
+HP:6001370	Acute retinal necrosis	is_observable_through	MAXO:0035003	fluorescein angiography	0000-0002-0736-9199
+HP:6001370	Acute retinal necrosis	is_observable_through	MAXO:0035004	fundoscopy	0000-0002-0736-9199
 HP:6001371	Cystic changes in greater tuberosity of the humerus	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:6001371	Cystic changes in greater tuberosity of the humerus	is_observable_through	MAXO:0035043	upper limb radiography	0000-0002-0736-9199
 HP:6001372	Positive Hawkins test	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
@@ -23894,6 +24197,7 @@ HP:6001445	Decreased circulating insulin-like growth factor 3 concentration	is_o
 HP:6001446	Airway chondritis	is_observable_through	MAXO:0001183	bronchoscopy	0000-0002-0736-9199
 HP:6001446	Airway chondritis	is_observable_through	MAXO:0010314	lung CT	0000-0002-0736-9199
 HP:6001446	Airway chondritis	is_observable_through	MAXO:0035078	pulmonary function testing	0000-0002-0736-9199
+HP:6001447	Costochondritis	is_observable_through	MAXO:0000527	physical examination	0000-0002-0736-9199
 HP:6001449	Increased plantar fascia thickness	is_observable_through	MAXO:0001311	MRI of the limb	0000-0002-0736-9199
 HP:6001449	Increased plantar fascia thickness	is_observable_through	MAXO:0010207	musculoskeletal ultrasonography	0000-0002-0736-9199
 HP:6001450	Increased mixed venous oxygen saturation	is_observable_through	MAXO:0000579	blood gas assessment	0000-0002-0736-9199
@@ -23937,6 +24241,7 @@ HP:6001486	Abnormal gag reflex	is_observable_through	MAXO:0000706	otolaryngologi
 HP:6001486	Abnormal gag reflex	is_observable_through	MAXO:0000716	neurologist evaluation	0000-0002-0736-9199
 HP:6001486	Abnormal gag reflex	is_observable_through	MAXO:0000733	speech-language pathologist evaluation	0000-0002-0736-9199
 HP:6001487	Abnormal lingual nerve physiology	is_observable_through	MAXO:0000716	neurologist evaluation	0000-0002-0736-9199
+HP:6001488	Abnormal vulvar morphology	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	0000-0002-0736-9199
 HP:6001489	Abnormal trapezius muscle morphology	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
 HP:6001489	Abnormal trapezius muscle morphology	is_observable_through	MAXO:0035051	MRI of the muscle organ	0000-0002-0736-9199
 HP:6001490	Trapezius asymmetry	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	0000-0002-0736-9199
@@ -23959,8 +24264,11 @@ HP:6001504	Increased mammary adipose tissue	is_observable_through	MAXO:0000790	c
 HP:6001504	Increased mammary adipose tissue	is_observable_through	MAXO:0010202	breast ultrasonography	0000-0002-0736-9199
 HP:6001504	Increased mammary adipose tissue	is_observable_through	MAXO:0010363	mammography procedure	0000-0002-0736-9199
 HP:6001505	Increased palmar soft tissue	is_observable_through	MAXO:0000487	clinical assessment	0000-0002-0736-9199
+HP:6001507	Irregular anterior hairline	is_observable_through	MAXO:0035069	dysmorphology assessment	0000-0002-0736-9199
 HP:6001516	Impaired first-phase insulin secretion	is_observable_through	MAXO:0000858	glucose tolerance test	0000-0002-0736-9199
 HP:6001518	Prominent plantar fat pad of forefoot	is_observable_through	MAXO:0000671	dermatology specialist evaluation	0000-0002-0736-9199
+HP:6001524	Poor oral mucosal wound healing	is_observable_through	MAXO:0000574	medical history taking	0000-0002-0736-9199
+HP:6001524	Poor oral mucosal wound healing	is_observable_through	MAXO:0035065	dentist evaluation	0000-0002-0736-9199
 HP:6001525	Impaired speech-in-noise perception	is_observable_through	MAXO:0000125	audiometric testing	0000-0002-0736-9199
 HP:6001525	Impaired speech-in-noise perception	is_observable_through	MAXO:0000734	audiologist evaluation	0000-0002-0736-9199
 HP:6001526	Retching	is_observable_through	MAXO:0000487	clinical assessment	0000-0002-0736-9199
