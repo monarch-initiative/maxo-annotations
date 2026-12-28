@@ -85,8 +85,8 @@ HP:0000072	Hydroureter	is_prenatally_observable_through	MAXO:0000520	fetal ultra
 HP:0000072	Hydroureter	is_observable_through	MAXO:0035061	pelvic CT	ORCID:0000-0002-0736-9199
 HP:0000073	Ureteral duplication	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000073	Ureteral duplication	is_observable_through	MAXO:0010219	pelvis ultrasonography	ORCID:0000-0002-0736-9199
-HP:0000074	Ureteropelvic junction obstruction	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0000074	Ureteropelvic junction obstruction	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0000074	Ureteropelvic junction obstruction	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0000074	Ureteropelvic junction obstruction	is_observable_through	MAXO:0000722	urologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000074	Ureteropelvic junction obstruction	is_observable_through	MAXO:0009065	intravenous pyelogram	ORCID:0000-0002-0736-9199
 HP:0000074	Ureteropelvic junction obstruction	is_observable_through	MAXO:0035083	CT urogram	ORCID:0000-0002-0736-9199
@@ -286,7 +286,7 @@ HP:0000228	Oral cavity telangiectasia	is_observable_through	MAXO:0000671	dermato
 HP:0000230	Gingivitis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0000232	Everted lower lip vermilion	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000233	Thin vermilion border	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
-HP:0000234	Abnormality of the head	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000234	Abnormality of the head	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000234	Abnormality of the head	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000235	Abnormal cranial suture/fontanelle morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000235	Abnormal cranial suture/fontanelle morphology	is_observable_through	MAXO:0035079	neonatologist evaluation	ORCID:0000-0002-0736-9199
@@ -387,8 +387,8 @@ HP:0000309	Abnormal midface morphology	is_prenatally_observable_through	MAXO:000
 HP:0000309	Abnormal midface morphology	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000311	Round face	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000311	Round face	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
-HP:0000315	Abnormality of the orbital region	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0000315	Abnormality of the orbital region	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0000315	Abnormality of the orbital region	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000316	Hypertelorism	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000316	Hypertelorism	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000317	Facial myokymia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -552,7 +552,7 @@ HP:0000460	Narrow nose	is_prenatally_observable_through	MAXO:0000520	fetal ultra
 HP:0000460	Narrow nose	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000463	Anteverted nares	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000463	Anteverted nares	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
-HP:0000464	Abnormality of the neck	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000464	Abnormality of the neck	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000464	Abnormality of the neck	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000465	Webbed neck	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000465	Webbed neck	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
@@ -562,7 +562,8 @@ HP:0000468	Increased adipose tissue around the neck	is_prenatally_observable_thr
 HP:0000468	Increased adipose tissue around the neck	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000470	Short neck	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000470	Short neck	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
-HP:0000471	Gastrointestinal angiodysplasia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000471	Gastrointestinal angiodysplasia	is_observable_through	MAXO:0001184	colonoscopy	ORCID:0000-0002-0736-9199
+HP:0000471	Gastrointestinal angiodysplasia	is_observable_through	MAXO:0001193	esophagogastroduodenoscopy	ORCID:0000-0002-0736-9199
 HP:0000472	Long neck	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000472	Long neck	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0000473	Torticollis	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	ORCID:0000-0002-0736-9199
@@ -922,7 +923,7 @@ HP:0000809	Urinary tract atresia	is_prenatally_observable_through	MAXO:0000520	f
 HP:0000809	Urinary tract atresia	is_observable_through	MAXO:0010219	pelvis ultrasonography	ORCID:0000-0002-0736-9199
 HP:0000811	Abnormal external genitalia morphology	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0000811	Abnormal external genitalia morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
-HP:0000812	Abnormal internal genitalia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000812	Abnormal internal genitalia	is_observable_through	MAXO:0000072	ultrasonography procedure	ORCID:0000-0002-0736-9199
 HP:0000812	Abnormal internal genitalia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000813	Bicornuate uterus	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0000813	Bicornuate uterus	is_observable_through	MAXO:0010201	uterine ultrasonography	ORCID:0000-0002-0736-9199
@@ -946,7 +947,7 @@ HP:0000830	Anterior hypopituitarism	is_observable_through	MAXO:0035005	circulati
 HP:0000830	Anterior hypopituitarism	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0000831	Insulin-resistant diabetes mellitus	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000832	Primary hypothyroidism	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
-HP:0000834	Abnormality of the adrenal glands	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000834	Abnormality of the adrenal glands	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000835	Adrenal hypoplasia	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
 HP:0000836	Hyperthyroidism	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0000837	Increased circulating gonadotropin level	is_observable_through	MAXO:0035005	circulating hormone measurement	ORCID:0000-0002-0736-9199
@@ -962,7 +963,7 @@ HP:0000845	Elevated circulating growth hormone concentration	is_observable_throu
 HP:0000846	Adrenal insufficiency	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000847	Abnormality of renin-angiotensin system	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000848	Increased circulating renin concentration	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
-HP:0000849	Adrenocortical abnormality	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000849	Adrenocortical abnormality	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000851	Congenital hypothyroidism	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0000852	Pseudohypoparathyroidism	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0000853	Goiter	is_observable_through	MAXO:0010214	thyroid ultrasonography	ORCID:0000-0002-0736-9199
@@ -974,7 +975,7 @@ HP:0000859	Increased circulating aldosterone concentration	is_observable_through
 HP:0000859	Increased circulating aldosterone concentration	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0000860	Parathyroid hypoplasia	is_observable_through	MAXO:0010208	neck ultrasonography	ORCID:0000-0002-0736-9199
 HP:0000863	Central diabetes insipidus	is_observable_through	MAXO:0035102	water deprivation test	ORCID:0000-0002-0736-9199
-HP:0000864	Abnormality of the hypothalamus-pituitary axis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0000864	Abnormality of the hypothalamus-pituitary axis	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0000866	Euthyroid multinodular goiter	is_observable_through	MAXO:0010214	thyroid ultrasonography	ORCID:0000-0002-0736-9199
 HP:0000867	Secondary hyperparathyroidism	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
 HP:0000868	Decreased fertility in females	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	ORCID:0000-0002-0736-9199
@@ -1327,8 +1328,8 @@ HP:0001195	Single umbilical artery	is_observable_through	MAXO:0000144	histologic
 HP:0001195	Single umbilical artery	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0001196	Short umbilical cord	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0001196	Short umbilical cord	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
-HP:0001197	Abnormality of prenatal development or birth	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0001197	Abnormality of prenatal development or birth	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0001197	Abnormality of prenatal development or birth	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0001199	Triphalangeal thumb	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0001199	Triphalangeal thumb	is_observable_through	MAXO:0035001	hand radiography	ORCID:0000-0002-0736-9199
 HP:0001204	Distal finger symphalangism	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -1420,7 +1421,8 @@ HP:0001288	Gait disturbance	is_observable_through	MAXO:0000716	neurologist evalu
 HP:0001289	Confusion	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0001290	Generalized hypotonia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001291	Abnormal cranial nerve morphology	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0001293	Cranial nerve compression	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0001293	Cranial nerve compression	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
+HP:0001293	Cranial nerve compression	is_observable_through	MAXO:0010312	head CT	ORCID:0000-0002-0736-9199
 HP:0001297	Stroke	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001298	Encephalopathy	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001300	Parkinsonism	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -1876,7 +1878,7 @@ HP:0001723	Restrictive cardiomyopathy	is_prenatally_observable_through	MAXO:0000
 HP:0001723	Restrictive cardiomyopathy	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0001727	Thromboembolic stroke	is_observable_through	MAXO:0000688	hematologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001730	Progressive hearing impairment	is_observable_through	MAXO:0000873	hearing examination	ORCID:0000-0002-0736-9199
-HP:0001732	Abnormality of the pancreas	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0001732	Abnormality of the pancreas	is_observable_through	MAXO:0000426	MRI of the abdomen	ORCID:0000-0002-0736-9199
 HP:0001732	Abnormality of the pancreas	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0001733	Pancreatitis	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001734	Annular pancreas	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -1888,7 +1890,7 @@ HP:0001738	Exocrine pancreatic insufficiency	is_observable_through	MAXO:0000685	
 HP:0001739	Abnormal nasopharynx morphology	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001741	Phimosis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0001742	Nasal congestion	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
-HP:0001743	Abnormality of the spleen	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0001743	Abnormality of the spleen	is_observable_through	MAXO:0010212	spleen ultrasonography	ORCID:0000-0002-0736-9199
 HP:0001744	Splenomegaly	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0001744	Splenomegaly	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0001746	Asplenia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -2097,7 +2099,7 @@ HP:0001933	Subcutaneous hemorrhage	is_observable_through	MAXO:0000688	hematologi
 HP:0001934	Persistent bleeding after trauma	is_observable_through	MAXO:0000688	hematologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001935	Microcytic anemia	is_observable_through	MAXO:0000688	hematologist evaluation	ORCID:0000-0002-0736-9199
 HP:0001937	Microangiopathic hemolytic anemia	is_observable_through	MAXO:0000688	hematologist evaluation	ORCID:0000-0002-0736-9199
-HP:0001939	Abnormality of metabolism/homeostasis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0001939	Abnormality of metabolism/homeostasis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0001941	Acidosis	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0001942	Metabolic acidosis	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0001943	Hypoglycemia	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -2580,8 +2582,8 @@ HP:0002406	Limb dysmetria	is_observable_through	MAXO:0000716	neurologist evaluat
 HP:0002408	Cerebral arteriovenous malformation	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0002410	Aqueductal stenosis	is_observable_through	MAXO:0010316	brain CT	ORCID:0000-0002-0736-9199
 HP:0002411	Myokymia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0002414	Spina bifida	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002414	Spina bifida	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0002414	Spina bifida	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002414	Spina bifida	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0002415	Leukodystrophy	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0002415	Leukodystrophy	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -2617,7 +2619,7 @@ HP:0002444	Hypothalamic hamartoma	is_prenatally_observable_through	MAXO:0001478	
 HP:0002445	Tetraplegia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002446	Astrocytosis	is_observable_through	MAXO:0000338	biopsy of brain	ORCID:0000-0002-0736-9199
 HP:0002448	Progressive encephalopathy	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0002450	Abnormal motor neuron morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0002450	Abnormal motor neuron morphology	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
 HP:0002451	Limb dystonia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002453	Abnormal globus pallidus morphology	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0002453	Abnormal globus pallidus morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -2745,22 +2747,22 @@ HP:0002574	Episodic abdominal pain	is_observable_through	MAXO:0000487	clinical a
 HP:0002574	Episodic abdominal pain	is_observable_through	MAXO:0000574	medical history taking	ORCID:0000-0002-0736-9199
 HP:0002575	Tracheoesophageal fistula	is_observable_through	MAXO:0001183	bronchoscopy	ORCID:0000-0002-0736-9199
 HP:0002576	Intussusception	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
-HP:0002577	Abnormal stomach morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0002577	Abnormal stomach morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0002577	Abnormal stomach morphology	is_observable_through	MAXO:0035037	gastroscopy	ORCID:0000-0002-0736-9199
 HP:0002578	Gastroparesis	is_observable_through	MAXO:0010351	abdominal radiographic procedure	ORCID:0000-0002-0736-9199
-HP:0002579	Gastrointestinal dysmotility	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0002579	Gastrointestinal dysmotility	is_observable_through	MAXO:0035030	gastrointestinal transit measurement	ORCID:0000-0002-0736-9199
 HP:0002580	Volvulus	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002580	Volvulus	is_observable_through	MAXO:0010351	abdominal radiographic procedure	ORCID:0000-0002-0736-9199
 HP:0002582	Atrophic gastritis	is_observable_through	MAXO:0035037	gastroscopy	ORCID:0000-0002-0736-9199
 HP:0002583	Colitis	is_observable_through	MAXO:0001184	colonoscopy	ORCID:0000-0002-0736-9199
 HP:0002584	Intestinal bleeding	is_observable_through	MAXO:0001184	colonoscopy	ORCID:0000-0002-0736-9199
-HP:0002585	Abnormal peritoneum morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0002585	Abnormal peritoneum morphology	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0002586	Peritonitis	is_observable_through	MAXO:0035040	abdominal paracentesis	ORCID:0000-0002-0736-9199
 HP:0002587	Projectile vomiting	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0002588	Duodenal ulcer	is_observable_through	MAXO:0035042	duodenoscopy	ORCID:0000-0002-0736-9199
-HP:0002589	Gastrointestinal atresia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0002589	Gastrointestinal atresia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0002589	Gastrointestinal atresia	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
+HP:0002589	Gastrointestinal atresia	is_observable_through	MAXO:0010351	abdominal radiographic procedure	ORCID:0000-0002-0736-9199
 HP:0002590	Paralytic ileus	is_observable_through	MAXO:0010351	abdominal radiographic procedure	ORCID:0000-0002-0736-9199
 HP:0002590	Paralytic ileus	is_observable_through	MAXO:0035030	gastrointestinal transit measurement	ORCID:0000-0002-0736-9199
 HP:0002591	Polyphagia	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -2901,7 +2903,6 @@ HP:0002691	Platybasia	is_prenatally_observable_through	MAXO:0000520	fetal ultras
 HP:0002691	Platybasia	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0002692	Hypoplastic facial bones	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002692	Hypoplastic facial bones	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
-HP:0002693	Abnormal skull base morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0002693	Abnormal skull base morphology	is_observable_through	MAXO:0010318	skull CT	ORCID:0000-0002-0736-9199
 HP:0002694	Sclerosis of skull base	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0002696	Abnormal parietal bone morphology	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
@@ -3008,12 +3009,12 @@ HP:0002812	Coxa vara	is_prenatally_observable_through	MAXO:0000520	fetal ultraso
 HP:0002812	Coxa vara	is_observable_through	MAXO:0010357	lower limb radiographic procedure	ORCID:0000-0002-0736-9199
 HP:0002813	Abnormal limb bone morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002813	Abnormal limb bone morphology	is_observable_through	MAXO:0010357	lower limb radiographic procedure	ORCID:0000-0002-0736-9199
-HP:0002814	Abnormality of the lower limb	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0002814	Abnormality of the lower limb	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0002814	Abnormality of the lower limb	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002815	Abnormality of the knee	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0002816	Genu recurvatum	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	ORCID:0000-0002-0736-9199
-HP:0002817	Abnormality of the upper limb	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0002817	Abnormality of the upper limb	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0002817	Abnormality of the upper limb	is_observable_through	MAXO:0035043	upper limb radiography	ORCID:0000-0002-0736-9199
 HP:0002818	Abnormal morphology of the radius	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002818	Abnormal morphology of the radius	is_observable_through	MAXO:0035043	upper limb radiography	ORCID:0000-0002-0736-9199
 HP:0002821	Neuropathic arthropathy	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -3450,7 +3451,7 @@ HP:0003281	Increased circulating ferritin concentration	is_observable_through	MA
 HP:0003281	Increased circulating ferritin concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
 HP:0003282	Decreased circulating alkaline phosphatase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0003286	Cystathioninemia	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
-HP:0003287	Abnormality of mitochondrial metabolism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0003287	Abnormality of mitochondrial metabolism	is_observable_through	MAXO:0000006	clinical laboratory procedure	ORCID:0000-0002-0736-9199
 HP:0003288	Mitochondrial propionyl-CoA carboxylase defect	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0003292	Decreased serum leptin	is_observable_through	MAXO:0035005	circulating hormone measurement	ORCID:0000-0002-0736-9199
 HP:0003292	Decreased serum leptin	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
@@ -3509,7 +3510,6 @@ HP:0003353	Propionyl-CoA carboxylase deficiency	is_observable_through	MAXO:00350
 HP:0003354	Hyperthreoninemia	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0003355	Aminoaciduria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0003357	Thymic hormone decreased	is_observable_through	MAXO:0035058	hormone measurement	ORCID:0000-0002-0736-9199
-HP:0003358	Elevated intracellular cystine	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0003359	Decreased urinary sulfate	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0003361	Tryptophanuria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0003362	Elevated circulating VLDL-C concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -3537,7 +3537,6 @@ HP:0003393	Thenar muscle atrophy	is_observable_through	MAXO:0000487	clinical ass
 HP:0003394	Muscle spasm	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0003396	Syringomyelia	is_observable_through	MAXO:0035014	MRI of the spinal cord	ORCID:0000-0002-0736-9199
 HP:0003397	Generalized hypotonia due to defect at the neuromuscular junction	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0003398	Abnormal synaptic transmission at the neuromuscular junction	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0003398	Abnormal synaptic transmission at the neuromuscular junction	is_observable_through	MAXO:0035091	electromyography procedure	ORCID:0000-0002-0736-9199
 HP:0003400	Basal lamina onion bulb formation	is_observable_through	MAXO:0035087	biopsy of peripheral nerve	ORCID:0000-0002-0736-9199
 HP:0003401	Paresthesia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -4700,8 +4699,8 @@ HP:0005164	Dysplastic pulmonary valve	is_prenatally_observable_through	MAXO:0000
 HP:0005164	Dysplastic pulmonary valve	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0005165	Shortened PR interval	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0005165	Shortened PR interval	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
-HP:0005168	Elevated right atrial pressure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0005168	Elevated right atrial pressure	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0005168	Elevated right atrial pressure	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0005170	Complete heart block with broad QRS complexes	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0005170	Complete heart block with broad QRS complexes	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
 HP:0005172	Left posterior fascicular block	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -6185,7 +6184,9 @@ HP:0007206	Hemimegalencephaly	is_prenatally_observable_through	MAXO:0000520	feta
 HP:0007206	Hemimegalencephaly	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0007207	Photosensitive tonic-clonic seizure	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007208	Irregular myelin loops	is_observable_through	MAXO:0035087	biopsy of peripheral nerve	ORCID:0000-0002-0736-9199
+HP:0007209	Facial paralysis	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0007209	Facial paralysis	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0007209	Facial paralysis	is_observable_through	MAXO:0010312	head CT	ORCID:0000-0002-0736-9199
 HP:0007210	Lower limb amyotrophy	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0007215	Periodic hyperkalemic paralysis	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007220	Demyelinating motor neuropathy	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -6599,7 +6600,9 @@ HP:0007799	Conjunctival whitish salt-like deposits	is_observable_through	MAXO:00
 HP:0007800	Increased axial length of the globe	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007802	Granular corneal dystrophy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007803	Monochromacy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
+HP:0007807	Optic nerve compression	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0007807	Optic nerve compression	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
+HP:0007807	Optic nerve compression	is_observable_through	MAXO:0010312	head CT	ORCID:0000-0002-0736-9199
 HP:0007807	Optic nerve compression	is_observable_through	MAXO:0035004	fundoscopy	ORCID:0000-0002-0736-9199
 HP:0007809	Punctate corneal dystrophy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007811	Horizontal pendular nystagmus	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
@@ -6690,7 +6693,9 @@ HP:0007947	Pericentral retinitis pigmentosa	is_observable_through	MAXO:0035004	f
 HP:0007948	Dense posterior cortical cataract	is_observable_through	MAXO:0000973	slit-lamp examination	ORCID:0000-0002-0736-9199
 HP:0007950	Peripapillary chorioretinal atrophy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007957	Corneal opacity	is_observable_through	MAXO:0000973	slit-lamp examination	ORCID:0000-0002-0736-9199
+HP:0007958	Optic atrophy from cranial nerve compression	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0007958	Optic atrophy from cranial nerve compression	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
+HP:0007958	Optic atrophy from cranial nerve compression	is_observable_through	MAXO:0010312	head CT	ORCID:0000-0002-0736-9199
 HP:0007958	Optic atrophy from cranial nerve compression	is_observable_through	MAXO:0035004	fundoscopy	ORCID:0000-0002-0736-9199
 HP:0007962	Speckled corneal dystrophy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007963	Abnormal fundus autofluorescence pattern	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
@@ -7251,7 +7256,6 @@ HP:0008772	Aplasia/Hypoplasia of the external ear	is_prenatally_observable_throu
 HP:0008772	Aplasia/Hypoplasia of the external ear	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0008773	Aplasia/Hypoplasia of the middle ear	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0008774	Aplasia/Hypoplasia of the inner ear	is_observable_through	MAXO:0000425	MRI of the head	ORCID:0000-0002-0736-9199
-HP:0008775	Abnormal prostate morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0008775	Abnormal prostate morphology	is_observable_through	MAXO:0000722	urologist evaluation	ORCID:0000-0002-0736-9199
 HP:0008776	Abnormal renal artery morphology	is_observable_through	MAXO:0001259	angiography	ORCID:0000-0002-0736-9199
 HP:0008776	Abnormal renal artery morphology	is_observable_through	MAXO:0009008	Doppler ultrasonography	ORCID:0000-0002-0736-9199
@@ -7365,7 +7369,7 @@ HP:0009017	Loss of gluteal subcutaneous adipose tissue	is_observable_through	MAX
 HP:0009019	Progressive loss of facial adipose tissue	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0009020	Exercise-induced muscle fatigue	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0009023	Abdominal wall muscle weakness	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0009025	Increased connective tissue	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0009025	Increased connective tissue	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0009026	Hypoplasia of latissimus dorsi muscle	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0009027	Foot dorsiflexor weakness	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0009028	Generalized weakness of limb muscles	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -8067,7 +8071,8 @@ HP:0009790	Hemisacrum	is_observable_through	MAXO:0035050	spine radiography	ORCID
 HP:0009791	Bifid sacrum	is_observable_through	MAXO:0035050	spine radiography	ORCID:0000-0002-0736-9199
 HP:0009792	Teratoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0009793	Presacral teratoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
-HP:0009794	Branchial anomaly	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0009794	Branchial anomaly	is_observable_through	MAXO:0010208	neck ultrasonography	ORCID:0000-0002-0736-9199
+HP:0009794	Branchial anomaly	is_observable_through	MAXO:0010315	neck CT	ORCID:0000-0002-0736-9199
 HP:0009795	Branchial fistula	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0009796	Branchial cyst	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0009797	Cholesteatoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -8542,9 +8547,9 @@ HP:0010281	Cleft lower lip	is_observable_through	MAXO:0000487	clinical assessmen
 HP:0010282	Thin lower lip vermilion	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0010284	Intra-oral hyperpigmentation	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0010285	Oral synechia	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
-HP:0010286	Abnormal salivary gland morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0010287	Abnormality of the submandibular glands	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0010288	Abnormality of the sublingual glands	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010286	Abnormal salivary gland morphology	is_observable_through	MAXO:0010208	neck ultrasonography	ORCID:0000-0002-0736-9199
+HP:0010287	Abnormality of the submandibular glands	is_observable_through	MAXO:0010208	neck ultrasonography	ORCID:0000-0002-0736-9199
+HP:0010288	Abnormality of the sublingual glands	is_observable_through	MAXO:0010208	neck ultrasonography	ORCID:0000-0002-0736-9199
 HP:0010289	Cleft maxillary alveolar ridge	is_observable_through	MAXO:0000425	MRI of the head	ORCID:0000-0002-0736-9199
 HP:0010289	Cleft maxillary alveolar ridge	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0010289	Cleft maxillary alveolar ridge	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -8754,10 +8759,13 @@ HP:0010475	Cloacal exstrophy	is_observable_through	MAXO:0000686	gastroenterologi
 HP:0010475	Cloacal exstrophy	is_observable_through	MAXO:0000722	urologist evaluation	ORCID:0000-0002-0736-9199
 HP:0010476	Aplasia/Hypoplasia of the bladder	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0010476	Aplasia/Hypoplasia of the bladder	is_observable_through	MAXO:0010215	bladder ultrasonography	ORCID:0000-0002-0736-9199
-HP:0010477	Aplasia of the bladder	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0010477	Aplasia of the bladder	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
-HP:0010478	Abnormality of the urachus	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010477	Aplasia of the bladder	is_observable_through	MAXO:0035034	pelvis MRI	ORCID:0000-0002-0736-9199
+HP:0010478	Abnormality of the urachus	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0010478	Abnormality of the urachus	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0010479	Patent urachus	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010479	Patent urachus	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0010479	Patent urachus	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0010480	Urethral fistula	is_observable_through	MAXO:0000722	urologist evaluation	ORCID:0000-0002-0736-9199
 HP:0010481	Urethral valve	is_observable_through	MAXO:0000722	urologist evaluation	ORCID:0000-0002-0736-9199
 HP:0010482	Acromelia of the upper limbs	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -9045,7 +9053,7 @@ HP:0010731	Extension of eyebrows towards upper eyelid	is_observable_through	MAXO
 HP:0010731	Extension of eyebrows towards upper eyelid	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0010732	Nodular changes affecting the eyelids	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0010733	Naevus flammeus of the eyelid	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
-HP:0010734	Fibrous dysplasia of bone	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010734	Fibrous dysplasia of bone	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
 HP:0010735	Polyostotic fibrous dysplasia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0010736	Monostotic fibrous dysplasia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0010739	Osteopoikilosis	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
@@ -9082,7 +9090,7 @@ HP:0010763	Low insertion of columella	is_observable_through	MAXO:0035069	dysmorp
 HP:0010764	Short eyelashes	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0010765	Palmar hyperkeratosis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0010766	Ectopic calcification	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
-HP:0010767	Sacrococcygeal pilonidal abnormality	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010767	Sacrococcygeal pilonidal abnormality	is_observable_through	MAXO:0000527	physical examination	ORCID:0000-0002-0736-9199
 HP:0010769	Pilonidal sinus	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0010770	Pilonidal fistula	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0010771	Pilonidal abscess	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
@@ -9219,7 +9227,7 @@ HP:0010883	Aortic valve atresia	is_prenatally_observable_through	MAXO:0000520	fe
 HP:0010883	Aortic valve atresia	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0010884	Acromelia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0010884	Acromelia	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
-HP:0010885	Avascular necrosis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010885	Avascular necrosis	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
 HP:0010886	Osteochondritis dissecans	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	ORCID:0000-0002-0736-9199
 HP:0010888	Morbus Koehler	is_observable_through	MAXO:0035006	foot radiography	ORCID:0000-0002-0736-9199
 HP:0010889	Morbus Kienboeck	is_observable_through	MAXO:0035001	hand radiography	ORCID:0000-0002-0736-9199
@@ -9347,7 +9355,7 @@ HP:0011001	Increased bone mineral density	is_observable_through	MAXO:0000595	rad
 HP:0011002	Osteopetrosis	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
 HP:0011003	High myopia	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011003	High myopia	is_observable_through	MAXO:0035103	refraction test	ORCID:0000-0002-0736-9199
-HP:0011004	Abnormal systemic arterial morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0011004	Abnormal systemic arterial morphology	is_observable_through	MAXO:0000682	cardiologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011005	Mixed cirrhosis	is_observable_through	MAXO:0000376	biopsy of liver	ORCID:0000-0002-0736-9199
 HP:0011006	Abnormal morphology of the musculature of the neck	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	ORCID:0000-0002-0736-9199
 HP:0011006	Abnormal morphology of the musculature of the neck	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -9358,7 +9366,7 @@ HP:0011014	Abnormal glucose homeostasis	is_observable_through	MAXO:0000685	endoc
 HP:0011015	Abnormal blood glucose concentration	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011015	Abnormal blood glucose concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0011017	Abnormal cellular physiology	is_observable_through	MAXO:0035122	cell function assay	ORCID:0000-0002-0736-9199
-HP:0011018	Abnormality of the cell cycle	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0011018	Abnormality of the cell cycle	is_observable_through	MAXO:0035122	cell function assay	ORCID:0000-0002-0736-9199
 HP:0011019	Abnormality of chromosome condensation	is_observable_through	MAXO:0000745	cytogenetic analysis	ORCID:0000-0002-0736-9199
 HP:0011020	Abnormality of mucopolysaccharide metabolism	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
 HP:0011021	Abnormal circulating enzyme concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -9369,12 +9377,12 @@ HP:0011024	Abnormality of the gastrointestinal tract	is_observable_through	MAXO:
 HP:0011025	Abnormal cardiovascular system physiology	is_observable_through	MAXO:0000682	cardiologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011026	Aplasia/Hypoplasia of the vagina	is_observable_through	MAXO:0010219	pelvis ultrasonography	ORCID:0000-0002-0736-9199
 HP:0011027	Abnormal fallopian tube morphology	is_observable_through	MAXO:0035034	pelvis MRI	ORCID:0000-0002-0736-9199
-HP:0011028	Abnormality of blood circulation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011028	Abnormality of blood circulation	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0011028	Abnormality of blood circulation	is_observable_through	MAXO:0000682	cardiologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011029	Internal hemorrhage	is_observable_through	MAXO:0000688	hematologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011030	Abnormal circulating transition element cation concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0011031	Abnormality of iron homeostasis	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
-HP:0011032	Abnormality of fluid regulation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0011032	Abnormality of fluid regulation	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0011033	Impairment of fructose metabolism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011034	Amyloid deposition	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0011035	Abnormal renal cortex morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -9458,7 +9466,6 @@ HP:0011112	Abnormal circulating cytokine concentration	is_observable_through	MAX
 HP:0011113	Abnormality of cytokine secretion	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
 HP:0011114	Defective production of NFKB1-dependent cytokines	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
 HP:0011115	Abnormal circulating chemokine concentration	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
-HP:0011116	Abnormal circulating interferon concentration	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011116	Abnormal circulating interferon concentration	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
 HP:0011117	Abnormal circulating interleukin concentration	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
 HP:0011118	Abnormality of tumor necrosis factor secretion	is_observable_through	MAXO:0000553	cytokine biomarker assessment	ORCID:0000-0002-0736-9199
@@ -9841,7 +9848,8 @@ HP:0011434	Low maternal circulating chorionic gonadotropin concentration	is_obse
 HP:0011435	Low maternal circulating PAPP-A concentration	is_observable_through	MAXO:0000566	clinical chemistry assessment	ORCID:0000-0002-0736-9199
 HP:0011436	Abnormal maternal serum screening	is_observable_through	MAXO:0000566	clinical chemistry assessment	ORCID:0000-0002-0736-9199
 HP:0011437	Maternal autoimmune disease	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
-HP:0011438	Maternal teratogenic exposure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0011438	Maternal teratogenic exposure	is_observable_through	MAXO:0000574	medical history taking	ORCID:0000-0002-0736-9199
+HP:0011438	Maternal teratogenic exposure	is_observable_through	MAXO:0001594	family medical history assessment	ORCID:0000-0002-0736-9199
 HP:0011439	Anesthetic-induced rhabdomylosis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0011440	Alcohol-induced rhabdomyolysis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0011441	Abnormal medulla oblongata morphology	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
@@ -10347,8 +10355,9 @@ HP:0011716	Junctional ectopic tachycardia	is_prenatally_observable_through	MAXO:
 HP:0011716	Junctional ectopic tachycardia	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
 HP:0011717	Atrioventricular reentrant tachycardia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0011717	Atrioventricular reentrant tachycardia	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
-HP:0011718	Abnormality of the pulmonary veins	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011718	Abnormality of the pulmonary veins	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0011718	Abnormality of the pulmonary veins	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
+HP:0011718	Abnormality of the pulmonary veins	is_observable_through	MAXO:0010319	CT angiogram	ORCID:0000-0002-0736-9199
 HP:0011719	Supracardiac total anomalous pulmonary venous connection	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0011719	Supracardiac total anomalous pulmonary venous connection	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0011720	Cardiac total anomalous pulmonary venous connection	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -10357,10 +10366,10 @@ HP:0011721	Infracardiac total anomalous pulmonary venous connection	is_prenatall
 HP:0011721	Infracardiac total anomalous pulmonary venous connection	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0011722	Mixed total anomalous pulmonary venous connection	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0011722	Mixed total anomalous pulmonary venous connection	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
-HP:0011723	Congenital malformation of the right heart	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0011723	Congenital malformation of the right heart	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
-HP:0011724	Uhl's anomaly	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0011723	Congenital malformation of the right heart	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0011724	Uhl's anomaly	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0011724	Uhl's anomaly	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0011725	Chaotic multifocal atrial tachycardia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0011725	Chaotic multifocal atrial tachycardia	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
 HP:0011726	Persistent fetal circulation	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -10451,7 +10460,7 @@ HP:0011802	Hamartoma of tongue	is_observable_through	MAXO:0000691	medical oncolo
 HP:0011803	Bifid nose	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0011803	Bifid nose	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0011804	Abnormal muscle physiology	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0011805	Abnormal skeletal muscle morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0011805	Abnormal skeletal muscle morphology	is_observable_through	MAXO:0000478	orthopedic surgeon evaluation	ORCID:0000-0002-0736-9199
 HP:0011807	Type 1 muscle fiber atrophy	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0011808	Decreased patellar reflex	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011809	Paradoxical myotonia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -10522,7 +10531,7 @@ HP:0011851	Hemopericardium	is_observable_through	MAXO:0010203	echocardiography	O
 HP:0011852	Chylopericardium	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0011853	Serous pericardial effusion	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0011854	Hemoperitoneum	is_observable_through	MAXO:0035106	paracentesis	ORCID:0000-0002-0736-9199
-HP:0011855	Pharyngeal edema	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0011855	Pharyngeal edema	is_observable_through	MAXO:0001189	laryngoscopy	ORCID:0000-0002-0736-9199
 HP:0011856	Pica	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0011857	Plasmacytoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011858	Reduced factor IX activity	is_observable_through	MAXO:0000836	blood coagulation test	ORCID:0000-0002-0736-9199
@@ -10545,7 +10554,6 @@ HP:0011874	Heparin-induced thrombocytopenia	is_observable_through	MAXO:0001509	b
 HP:0011875	Abnormal platelet morphology	is_observable_through	MAXO:0035113	platelet transmission electron microscopy	ORCID:0000-0002-0736-9199
 HP:0011876	Abnormal platelet volume	is_observable_through	MAXO:0000829	blood cell measurement	ORCID:0000-0002-0736-9199
 HP:0011877	Increased mean platelet volume	is_observable_through	MAXO:0000829	blood cell measurement	ORCID:0000-0002-0736-9199
-HP:0011878	Abnormal platelet membrane protein expression	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011879	Decreased platelet glycoprotein Ib-IX-V	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011880	Acute disseminated intravascular coagulation	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0011881	Decreased platelet glycoprotein VI	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
@@ -10583,8 +10591,9 @@ HP:0011911	Abnormal metacarpophalangeal joint morphology	is_observable_through	M
 HP:0011912	Abnormality of the glenoid fossa	is_observable_through	MAXO:0035008	shoulder radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0011913	Lumbar hypertrichosis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0011914	Thoracic hypertrichosis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
-HP:0011915	Cardiovascular calcification	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0011915	Cardiovascular calcification	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0011915	Cardiovascular calcification	is_observable_through	MAXO:0000571	computed tomography procedure	ORCID:0000-0002-0736-9199
+HP:0011915	Cardiovascular calcification	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0011916	Toe extensor amyotrophy	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011917	Short 5th toe	is_observable_through	MAXO:0035006	foot radiography	ORCID:0000-0002-0736-9199
 HP:0011918	Clinodactyly of the 4th toe	is_observable_through	MAXO:0035006	foot radiography	ORCID:0000-0002-0736-9199
@@ -10959,7 +10968,7 @@ HP:0012239	Atransferrinemia	is_observable_through	MAXO:0000865	protein measureme
 HP:0012240	Increased intramyocellular lipid droplets	is_observable_through	MAXO:0035023	tissue metabolite measurement	ORCID:0000-0002-0736-9199
 HP:0012241	Levator palpebrae superioris atrophy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012242	Superior rectus atrophy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012243	Abnormal reproductive system morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0012243	Abnormal reproductive system morphology	is_observable_through	MAXO:0035057	reproductive endocrinologist assessment	ORCID:0000-0002-0736-9199
 HP:0012244	Abnormal sex determination	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012245	Sex reversal	is_observable_through	MAXO:0000685	endocrinologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012246	Oculomotor nerve palsy	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
@@ -10969,7 +10978,7 @@ HP:0012249	Abnormal ST segment	is_observable_through	MAXO:0000900	electrocardiog
 HP:0012250	ST segment depression	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
 HP:0012251	ST segment elevation	is_observable_through	MAXO:0000900	electrocardiography	ORCID:0000-0002-0736-9199
 HP:0012252	Abnormal respiratory system morphology	is_observable_through	MAXO:0000693	pulmonologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012253	Abnormal respiratory epithelium morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0012253	Abnormal respiratory epithelium morphology	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
 HP:0012254	Ewing sarcoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012255	Dynein arm defect of respiratory motile cilia	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
 HP:0012256	Absent outer dynein arms	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
@@ -11061,8 +11070,7 @@ HP:0012331	Abnormal autonomic nervous system morphology	is_observable_through	MA
 HP:0012332	Abnormal autonomic nervous system physiology	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012333	Abnormal sudomotor regulation	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012334	Extrahepatic cholestasis	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012337	Abnormal homeostasis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0012339	Increased resting energy expenditure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0012337	Abnormal homeostasis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0012340	Decreased resting energy expenditure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0012341	Microprolactinoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012342	Macroprolactinoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -11159,7 +11167,7 @@ HP:0012421	Congenital absence of foreskin	is_observable_through	MAXO:0000487	cli
 HP:0012422	Villous hypertrophy of choroid plexus	is_observable_through	MAXO:0010316	brain CT	ORCID:0000-0002-0736-9199
 HP:0012423	Colonic inertia	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012424	Chorioretinitis	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012425	Stercoral ulcer	is_observable_through	MAXO:0035037	gastroscopy	ORCID:0000-0002-0736-9199
+HP:0012425	Stercoral ulcer	is_observable_through	MAXO:0001184	colonoscopy	ORCID:0000-0002-0736-9199
 HP:0012426	Optic disc drusen	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012426	Optic disc drusen	is_observable_through	MAXO:0035004	fundoscopy	ORCID:0000-0002-0736-9199
 HP:0012427	Increased femoral anteversion	is_observable_through	MAXO:0010357	lower limb radiographic procedure	ORCID:0000-0002-0736-9199
@@ -11196,8 +11204,8 @@ HP:0012444	Brain atrophy	is_prenatally_observable_through	MAXO:0001478	fetal MRI
 HP:0012446	Decreased CSF 5-methyltetrahydrofolate concentration	is_observable_through	MAXO:0001169	cerebrospinal fluid specimen collection	ORCID:0000-0002-0736-9199
 HP:0012446	Decreased CSF 5-methyltetrahydrofolate concentration	is_observable_through	MAXO:0035007	cerebrospinal fluid analysis	ORCID:0000-0002-0736-9199
 HP:0012446	Decreased CSF 5-methyltetrahydrofolate concentration	is_observable_through	MAXO:0035029	cerebrospinal fluid metabolite measurement	ORCID:0000-0002-0736-9199
-HP:0012447	Abnormal myelination	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0012448	Delayed myelination	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0012447	Abnormal myelination	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0012448	Delayed myelination	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012448	Delayed myelination	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0012449	Sacroiliac joint synovitis	is_observable_through	MAXO:0001253	pelvic radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0012450	Chronic constipation	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
@@ -11305,7 +11313,7 @@ HP:0012532	Chronic pain	is_observable_through	MAXO:0000574	medical history takin
 HP:0012533	Allodynia	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0012533	Allodynia	is_observable_through	MAXO:0000574	medical history taking	ORCID:0000-0002-0736-9199
 HP:0012534	Dysesthesia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012535	Abnormal synaptic transmission	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0012535	Abnormal synaptic transmission	is_observable_through	MAXO:0020031	neurophysiological assessment	ORCID:0000-0002-0736-9199
 HP:0012536	Maternal anticardiolipin antibody positive	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0012537	Food intolerance	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0012538	Gluten intolerance	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
@@ -11398,6 +11406,7 @@ HP:0012614	Abnormal urine cytology	is_observable_through	MAXO:0000143	urine cyto
 HP:0012615	Cylindruria	is_observable_through	MAXO:0000143	urine cytology examination	ORCID:0000-0002-0736-9199
 HP:0012616	Leukocyte cylindruria	is_observable_through	MAXO:0000143	urine cytology examination	ORCID:0000-0002-0736-9199
 HP:0012617	Erythrocyte cylindruria	is_observable_through	MAXO:0000143	urine cytology examination	ORCID:0000-0002-0736-9199
+HP:0012618	Urachal cyst	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0012618	Urachal cyst	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0012619	Multiple bladder diverticula	is_observable_through	MAXO:0010215	bladder ultrasonography	ORCID:0000-0002-0736-9199
 HP:0012620	Cloacal abnormality	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
@@ -11422,7 +11431,7 @@ HP:0012636	Retinal venous occlusion	is_observable_through	MAXO:0000703	ophthalmo
 HP:0012636	Retinal venous occlusion	is_observable_through	MAXO:0035004	fundoscopy	ORCID:0000-0002-0736-9199
 HP:0012637	Renal calcium wasting	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0012638	Abnormal nervous system physiology	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012639	Abnormal nervous system morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0012639	Abnormal nervous system morphology	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012640	Abnormality of intracranial pressure	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012641	Decreased intracranial pressure	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012642	Cerebellar agenesis	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
@@ -11489,7 +11498,6 @@ HP:0012686	Increased pineal volume	is_observable_through	MAXO:0000427	MRI of the
 HP:0012687	Agenesis of pineal gland	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0012687	Agenesis of pineal gland	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0012688	Abnormality of pineal physiology	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
-HP:0012689	Abnormal pineal melatonin secretion	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0012690	T2 hypointense thalamus	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0012690	T2 hypointense thalamus	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0012691	Focal T2 hypointense thalamic lesion	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
@@ -11819,7 +11827,8 @@ HP:0020043	Vertical incomitant strabismus	is_observable_through	MAXO:0000703	oph
 HP:0020044	Horizontal incomitant strabismus	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0020045	Esodeviation	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0020046	Accommodative esotropia	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
-HP:0020047	Abnormal myeloid cell morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0020047	Abnormal myeloid cell morphology	is_observable_through	MAXO:0000753	bone marrow examination	ORCID:0000-0002-0736-9199
+HP:0020047	Abnormal myeloid cell morphology	is_observable_through	MAXO:0000831	blood smear test	ORCID:0000-0002-0736-9199
 HP:0020048	Reduced bone-marrow pro-B cell count	is_observable_through	MAXO:0000336	biopsy of bone marrow	ORCID:0000-0002-0736-9199
 HP:0020049	Exodeviation	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0020050	Anti-granulocyte-macrophage colony stimulating factor antibody positivity	is_observable_through	MAXO:0000609	serology testing	ORCID:0000-0002-0736-9199
@@ -12455,7 +12464,6 @@ HP:0025202	Elevated circulating apolipoprotein A-IV concentration	is_observable_
 HP:0025202	Elevated circulating apolipoprotein A-IV concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
 HP:0025203	Caput medusae	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0025230	Tendonitis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
-HP:0025231	Abnormal synovial bursa morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0025232	Bursitis	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0025233	Sleep paralysis	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
 HP:0025234	Parasomnia	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
@@ -12674,7 +12682,6 @@ HP:0025459	Increased CSF/serum albumin ratio	is_observable_through	MAXO:0035007	
 HP:0025460	High myoinositol in brain by MRS	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0025460	High myoinositol in brain by MRS	is_observable_through	MAXO:0020033	magnetic resonance spectroscopy	ORCID:0000-0002-0736-9199
 HP:0025461	Abnormal cell morphology	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
-HP:0025463	Abnormality of redox activity	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0025463	Abnormality of redox activity	is_observable_through	MAXO:0035071	reactive oxygen species measurement	ORCID:0000-0002-0736-9199
 HP:0025464	Increased reactive oxygen species production	is_observable_through	MAXO:0035071	reactive oxygen species measurement	ORCID:0000-0002-0736-9199
 HP:0025465	Abnormal circulating beta globulin concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -13165,7 +13172,7 @@ HP:0030055	Hyperconvex toenail	is_observable_through	MAXO:0000671	dermatology sp
 HP:0030056	Uncombable hair	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0030057	Autoimmune antibody positivity	is_observable_through	MAXO:0000609	serology testing	ORCID:0000-0002-0736-9199
 HP:0030058	Sickled erythrocytes	is_observable_through	MAXO:0000829	blood cell measurement	ORCID:0000-0002-0736-9199
-HP:0030059	Mitochondrial depletion	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0030059	Mitochondrial depletion	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
 HP:0030060	Nervous tissue neoplasm	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0030060	Nervous tissue neoplasm	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0030061	Neuroectodermal neoplasm	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -13968,6 +13975,8 @@ HP:0030732	Dysplastic tricuspid valve	is_prenatally_observable_through	MAXO:0000
 HP:0030732	Dysplastic tricuspid valve	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0030733	Vesicoallantoic abdominal wall defect	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0030733	Vesicoallantoic abdominal wall defect	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0030733	Vesicoallantoic abdominal wall defect	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0030733	Vesicoallantoic abdominal wall defect	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0030735	Ureterovesical junction obstruction	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0030735	Ureterovesical junction obstruction	is_observable_through	MAXO:0001194	ureteroscopy	ORCID:0000-0002-0736-9199
 HP:0030736	Sacrococcygeal teratoma	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -13993,8 +14002,9 @@ HP:0030750	Grade III preterm intraventricular hemorrhage	is_observable_through	M
 HP:0030751	Grade IV preterm intraventricular hemorrhage	is_observable_through	MAXO:0010316	brain CT	ORCID:0000-0002-0736-9199
 HP:0030752	Dacryocystocele	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0030753	Intrauterine fetal demise of one twin after midgestation	is_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
-HP:0030754	Allantoic cyst	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0030754	Allantoic cyst	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0030754	Allantoic cyst	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0030754	Allantoic cyst	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0030755	Craniofacial teratoma	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0030755	Craniofacial teratoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0030756	Erythrodontia	is_observable_through	MAXO:0035065	dentist evaluation	ORCID:0000-0002-0736-9199
@@ -14425,7 +14435,6 @@ HP:0031127	Impaired convulxin-induced platelet aggregation	is_observable_through
 HP:0031128	Impaired collagen-related peptide-induced platelet aggregation	is_observable_through	MAXO:0035094	platelet aggregation assay	ORCID:0000-0002-0736-9199
 HP:0031129	Impaired phorbol myristate acetate-induced platelet aggregation	is_observable_through	MAXO:0035094	platelet aggregation assay	ORCID:0000-0002-0736-9199
 HP:0031130	Impaired calcium ionophore-induced platelet aggregation	is_observable_through	MAXO:0035094	platelet aggregation assay	ORCID:0000-0002-0736-9199
-HP:0031131	Abnormal platelet phosphatidylserine exposure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031132	Impaired annexin V binding to platelet phosphatidylserine	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031133	Increased annexin V binding to platelet phosphatidylserine	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031134	Cor triatriatum sinister	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -14456,8 +14465,8 @@ HP:0031152	Full-thickness macular hole	is_observable_through	MAXO:0000703	ophtha
 HP:0031152	Full-thickness macular hole	is_observable_through	MAXO:0035004	fundoscopy	ORCID:0000-0002-0736-9199
 HP:0031153	Membranous vitreous appearance	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0031154	Beaded vitreous appearance	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
-HP:0031155	Increased Arden ratio of electrooculogram	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031155	Increased Arden ratio of electrooculogram	is_observable_through	MAXO:0035097	visual evoked potential procedure	ORCID:0000-0002-0736-9199
+HP:0031155	Increased Arden ratio of electrooculogram	is_observable_through	MAXO:0035121	electrooculogram procedure	ORCID:0000-0002-0736-9199
 HP:0031156	Decreased platelet glycoprotein Ib	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031157	Carotid cavernous fistula	is_observable_through	MAXO:0010218	carotid ultrasonography	ORCID:0000-0002-0736-9199
 HP:0031158	Widened atrophic scar	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
@@ -14596,7 +14605,6 @@ HP:0031281	Sialadenitis	is_observable_through	MAXO:0000487	clinical assessment	O
 HP:0031282	Malalignment of the great toenail	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0031283	Tufted hairs	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0031284	Flushing	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
-HP:0031285	Abnormal perifollicular morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031286	Perifollicular erythema	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0031287	Seborrheic keratosis	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0031287	Seborrheic keratosis	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -14614,8 +14622,8 @@ HP:0031296	Atrial septal hypertrophy	is_prenatally_observable_through	MAXO:00005
 HP:0031296	Atrial septal hypertrophy	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0031298	Coronary sinus enlargement	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0031298	Coronary sinus enlargement	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
-HP:0031299	Elevated left atrial pressure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031299	Elevated left atrial pressure	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0031299	Elevated left atrial pressure	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0031300	Abnormal circulating properdin concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0031300	Abnormal circulating properdin concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
 HP:0031301	Peripheral arterial calcification	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
@@ -14983,7 +14991,6 @@ HP:0031563	Coronary arteriovenous fistula	is_observable_through	MAXO:0001319	X-r
 HP:0031563	Coronary arteriovenous fistula	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0031563	Coronary arteriovenous fistula	is_observable_through	MAXO:0010319	CT angiogram	ORCID:0000-0002-0736-9199
 HP:0031563	Coronary arteriovenous fistula	is_observable_through	MAXO:0035088	magnetic resonance angiography procedure	ORCID:0000-0002-0736-9199
-HP:0031564	Bronchial isomerism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031564	Bronchial isomerism	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0031564	Bronchial isomerism	is_observable_through	MAXO:0001303	cardiac MRI	ORCID:0000-0002-0736-9199
 HP:0031564	Bronchial isomerism	is_prenatally_observable_through	MAXO:0009007	fetal echocardiography	ORCID:0000-0002-0736-9199
@@ -15419,17 +15426,14 @@ HP:0031848	Cock-walk gait	is_observable_through	MAXO:0000716	neurologist evaluat
 HP:0031849	Sleep-wake inversion	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
 HP:0031850	Abnormal hematocrit	is_observable_through	MAXO:0000829	blood cell measurement	ORCID:0000-0002-0736-9199
 HP:0031851	Reduced hematocrit	is_observable_through	MAXO:0000829	blood cell measurement	ORCID:0000-0002-0736-9199
-HP:0031853	Isomerism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031853	Isomerism	is_observable_through	MAXO:0001303	cardiac MRI	ORCID:0000-0002-0736-9199
 HP:0031853	Isomerism	is_prenatally_observable_through	MAXO:0009007	fetal echocardiography	ORCID:0000-0002-0736-9199
 HP:0031853	Isomerism	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0031853	Isomerism	is_observable_through	MAXO:0035044	cardiac CT	ORCID:0000-0002-0736-9199
-HP:0031854	Left Isomerism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031854	Left Isomerism	is_observable_through	MAXO:0001303	cardiac MRI	ORCID:0000-0002-0736-9199
 HP:0031854	Left Isomerism	is_prenatally_observable_through	MAXO:0009007	fetal echocardiography	ORCID:0000-0002-0736-9199
 HP:0031854	Left Isomerism	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0031854	Left Isomerism	is_observable_through	MAXO:0035044	cardiac CT	ORCID:0000-0002-0736-9199
-HP:0031855	Right isomerism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0031855	Right isomerism	is_observable_through	MAXO:0001303	cardiac MRI	ORCID:0000-0002-0736-9199
 HP:0031855	Right isomerism	is_prenatally_observable_through	MAXO:0009007	fetal echocardiography	ORCID:0000-0002-0736-9199
 HP:0031855	Right isomerism	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
@@ -15659,7 +15663,7 @@ HP:0032060	Epithelioid hemangioma	is_observable_through	MAXO:0000691	medical onc
 HP:0032061	Severely increased total eosinophil count	is_observable_through	MAXO:0001509	blood cell count	ORCID:0000-0002-0736-9199
 HP:0032062	Mallory-Weiss tear	is_observable_through	MAXO:0001200	esophagoscopy	ORCID:0000-0002-0736-9199
 HP:0032063	Ankle joint effusion	is_observable_through	MAXO:0035006	foot radiography	ORCID:0000-0002-0736-9199
-HP:0032064	Gastrointestinal eosinophilia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0032064	Gastrointestinal eosinophilia	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
 HP:0032065	Abnormal circulating bicarbonate concentration	is_observable_through	MAXO:0000566	clinical chemistry assessment	ORCID:0000-0002-0736-9199
 HP:0032065	Abnormal circulating bicarbonate concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0032066	Decreased serum bicarbonate concentration	is_observable_through	MAXO:0000566	clinical chemistry assessment	ORCID:0000-0002-0736-9199
@@ -15873,7 +15877,7 @@ HP:0032241	Cervical neoplasm	is_observable_through	MAXO:0000141	pap smear examin
 HP:0032242	Cervical intraepithelial neoplasia	is_observable_through	MAXO:0000141	pap smear examination	ORCID:0000-0002-0736-9199
 HP:0032243	Abnormal tissue metabolite concentration	is_observable_through	MAXO:0035023	tissue metabolite measurement	ORCID:0000-0002-0736-9199
 HP:0032244	Decreased serum thromboxane B2	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
-HP:0032245	Abnormal metabolism	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0032245	Abnormal metabolism	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0032247	Persistent CMV viremia	is_observable_through	MAXO:0000588	clinical nucleic acid testing for pathogens	ORCID:0000-0002-0736-9199
 HP:0032247	Persistent CMV viremia	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
 HP:0032247	Persistent CMV viremia	is_observable_through	MAXO:0000690	infectious disease internist evaluation	ORCID:0000-0002-0736-9199
@@ -16644,7 +16648,6 @@ HP:0033008	Increased Z-disc width	is_observable_through	MAXO:0000387	biopsy of m
 HP:0033009	Increased fecal coproporphyrin 1	is_observable_through	MAXO:0035047	stool metabolite measurement	ORCID:0000-0002-0736-9199
 HP:0033010	Increased fecal coproporphyrin 3	is_observable_through	MAXO:0035047	stool metabolite measurement	ORCID:0000-0002-0736-9199
 HP:0033011	Platystencephaly	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
-HP:0033012	Abnormal salivary metabolite concentration	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0033013	Abnormal salivary cortisol level	is_observable_through	MAXO:0035105	salivary cortisol test	ORCID:0000-0002-0736-9199
 HP:0033014	Decreased salivary cortisol level	is_observable_through	MAXO:0035105	salivary cortisol test	ORCID:0000-0002-0736-9199
 HP:0033015	Increased salivary cortisol level	is_observable_through	MAXO:0035105	salivary cortisol test	ORCID:0000-0002-0736-9199
@@ -16791,7 +16794,6 @@ HP:0033136	Lymph node abscess	is_observable_through	MAXO:0010200	abdominal ultra
 HP:0033136	Lymph node abscess	is_observable_through	MAXO:0010361	cholangiography procedure	ORCID:0000-0002-0736-9199
 HP:0033136	Lymph node abscess	is_observable_through	MAXO:0035036	blood culture procedure	ORCID:0000-0002-0736-9199
 HP:0033136	Lymph node abscess	is_observable_through	MAXO:0035049	endoscopic retrograde cholangiopancreatography	ORCID:0000-0002-0736-9199
-HP:0033137	Abnormal pulmonary alveolar system morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0033137	Abnormal pulmonary alveolar system morphology	is_observable_through	MAXO:0000380	biopsy of lung	ORCID:0000-0002-0736-9199
 HP:0033138	Right atrial thrombus	is_observable_through	MAXO:0010203	echocardiography	ORCID:0000-0002-0736-9199
 HP:0033139	Elevated circulating uracil concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -17063,7 +17065,8 @@ HP:0033387	Elevated circulating pyridinoline concentration	is_observable_through
 HP:0033388	Abnormal bronchial artery morphology	is_observable_through	MAXO:0001259	angiography	ORCID:0000-0002-0736-9199
 HP:0033388	Abnormal bronchial artery morphology	is_observable_through	MAXO:0010319	CT angiogram	ORCID:0000-0002-0736-9199
 HP:0033389	Bronchopulmonary anastomosis	is_observable_through	MAXO:0001183	bronchoscopy	ORCID:0000-0002-0736-9199
-HP:0033390	Bronchial artery dilatation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0033390	Bronchial artery dilatation	is_observable_through	MAXO:0001259	angiography	ORCID:0000-0002-0736-9199
+HP:0033390	Bronchial artery dilatation	is_observable_through	MAXO:0010319	CT angiogram	ORCID:0000-0002-0736-9199
 HP:0033391	Bronchial artery hypertrophy	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0033392	Perivascular pre-capillary pulmonary artery inflammation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0033393	Irregularly shaped sperm tail	is_observable_through	MAXO:0035075	sperm analysis	ORCID:0000-0002-0736-9199
@@ -17079,8 +17082,9 @@ HP:0033400	Acute abdomen	is_observable_through	MAXO:0000487	clinical assessment	
 HP:0033400	Acute abdomen	is_observable_through	MAXO:0000574	medical history taking	ORCID:0000-0002-0736-9199
 HP:0033401	Tissue ischemia	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0033402	Digital ischemia	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
-HP:0033403	Testicular ischemia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0033404	Intestinal ischemia	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0033403	Testicular ischemia	is_observable_through	MAXO:0001171	testicular ultrasonography	ORCID:0000-0002-0736-9199
+HP:0033404	Intestinal ischemia	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
+HP:0033404	Intestinal ischemia	is_observable_through	MAXO:0010319	CT angiogram	ORCID:0000-0002-0736-9199
 HP:0033405	Abnormal circulating organic amino compound concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0033406	Elevated circulating phosphoethanolamine concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0033407	Elevated urine acetoacetic acid level	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
@@ -17105,9 +17109,9 @@ HP:0033424	Pulmonary arterial hypertension with lack of acute response to NO cha
 HP:0033425	Periungual erythema	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0033426	Pulmonary air embolism	is_observable_through	MAXO:0000693	pulmonologist evaluation	ORCID:0000-0002-0736-9199
 HP:0033427	Pulmonary capillary angioectasia	is_observable_through	MAXO:0000380	biopsy of lung	ORCID:0000-0002-0736-9199
-HP:0033428	Systemic autoinflammation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0033428	Systemic autoinflammation	is_observable_through	MAXO:0000694	rheumatologist evaluation	ORCID:0000-0002-0736-9199
 HP:0033429	Neuroinflammation	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0033430	Non-infectious meningitis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0033430	Non-infectious meningitis	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0033431	Cytomegalovirus colitis	is_observable_through	MAXO:0000369	biopsy of intestine	ORCID:0000-0002-0736-9199
 HP:0033431	Cytomegalovirus colitis	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
 HP:0033431	Cytomegalovirus colitis	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
@@ -18265,7 +18269,7 @@ HP:0034543	Mycobacterium bacteremia	is_observable_through	MAXO:0000690	infectiou
 HP:0034543	Mycobacterium bacteremia	is_observable_through	MAXO:0035036	blood culture procedure	ORCID:0000-0002-0736-9199
 HP:0034544	Decreased delta-aminolevulinate dehydratase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0034545	Elevated circulating pancreatic secretory trypsin inhibitor activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
-HP:0034546	Presence of uterus in 46,XY individual	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0034546	Presence of uterus in 46,XY individual	is_observable_through	MAXO:0010201	uterine ultrasonography	ORCID:0000-0002-0736-9199
 HP:0034547	Intraluminal meconium calcification	is_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0034548	Portal vein hypoplasia	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0034549	Adrenal leiomyoma	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
@@ -18370,13 +18374,14 @@ HP:0034625	Brain xanthomatosis	is_observable_through	MAXO:0000338	biopsy of brai
 HP:0034626	Pulmonary xanthomatosis	is_observable_through	MAXO:0000380	biopsy of lung	ORCID:0000-0002-0736-9199
 HP:0034627	Bone marrow xanthomatosis	is_observable_through	MAXO:0000336	biopsy of bone marrow	ORCID:0000-0002-0736-9199
 HP:0034628	Lymph node xanthomatosis	is_observable_through	MAXO:0000381	biopsy of lymph node	ORCID:0000-0002-0736-9199
-HP:0034629	Xanthoma of bone	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0034629	Xanthoma of bone	is_observable_through	MAXO:0000337	biopsy of bone tissue	ORCID:0000-0002-0736-9199
+HP:0034629	Xanthoma of bone	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
 HP:0034633	Reduced muscle enolase activity	is_observable_through	MAXO:0035011	enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0034633	Reduced muscle enolase activity	is_observable_through	MAXO:0035020	tissue enzyme activity assessment	ORCID:0000-0002-0736-9199
 HP:0034635	Muscle fiber granulofilamentous inclusion bodies	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0034636	Bone marrow myeloid vacuolization	is_observable_through	MAXO:0000336	biopsy of bone marrow	ORCID:0000-0002-0736-9199
 HP:0034637	Pulmonary cylindroma	is_observable_through	MAXO:0000380	biopsy of lung	ORCID:0000-0002-0736-9199
-HP:0034638	Colonic fibrinopurulent exudate	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0034638	Colonic fibrinopurulent exudate	is_observable_through	MAXO:0001184	colonoscopy	ORCID:0000-0002-0736-9199
 HP:0034639	Bloodstream microfilaria	is_observable_through	MAXO:0000690	infectious disease internist evaluation	ORCID:0000-0002-0736-9199
 HP:0034639	Bloodstream microfilaria	is_observable_through	MAXO:0035036	blood culture procedure	ORCID:0000-0002-0736-9199
 HP:0034640	Skin infectious agent	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
@@ -18842,7 +18847,6 @@ HP:0040011	Flat posterior fossa	is_observable_through	MAXO:0000427	MRI of the br
 HP:0040012	Chromosome breakage	is_observable_through	MAXO:0000746	chromosomal breakage analysis	ORCID:0000-0002-0736-9199
 HP:0040013	Decreased mitochondrial number	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
 HP:0040014	Increased mitochondrial number	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
-HP:0040015	Increased activity of mitochondrial respiratory chain	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0040015	Increased activity of mitochondrial respiratory chain	is_observable_through	MAXO:0020021	mitochondrial complex activity assessment	ORCID:0000-0002-0736-9199
 HP:0040016	Prominent coccyx	is_observable_through	MAXO:0001253	pelvic radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0040017	Protruding coccyx	is_observable_through	MAXO:0001253	pelvic radiograph procedure	ORCID:0000-0002-0736-9199
@@ -20032,6 +20036,7 @@ HP:0100523	Liver abscess	is_prenatally_observable_through	MAXO:0000520	fetal ult
 HP:0100523	Liver abscess	is_observable_through	MAXO:0010204	liver ultrasonography	ORCID:0000-0002-0736-9199
 HP:0100524	Limb duplication	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0100524	Limb duplication	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
+HP:0100525	Urachus fistula	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0100525	Urachus fistula	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0100526	Neoplasm of the lung	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0100527	Neoplasia of the pleura	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -20165,8 +20170,8 @@ HP:0100629	Midline facial cleft	is_observable_through	MAXO:0035069	dysmorphology
 HP:0100630	Neoplasia of the nasopharynx	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0100631	Neoplasm of the adrenal gland	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0100631	Neoplasm of the adrenal gland	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
-HP:0100632	Pulmonary sequestration	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0100632	Pulmonary sequestration	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:0100632	Pulmonary sequestration	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0100632	Pulmonary sequestration	is_observable_through	MAXO:0010317	chest CT	ORCID:0000-0002-0736-9199
 HP:0100633	Esophagitis	is_observable_through	MAXO:0001200	esophagoscopy	ORCID:0000-0002-0736-9199
 HP:0100634	Neuroendocrine neoplasm	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -20255,7 +20260,7 @@ HP:0100724	Hypercoagulability	is_observable_through	MAXO:0000688	hematologist ev
 HP:0100725	Lichenification	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0100726	Kaposi's sarcoma	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0100726	Kaposi's sarcoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
-HP:0100727	Histiocytosis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0100727	Histiocytosis	is_observable_through	MAXO:0000144	histological examination	ORCID:0000-0002-0736-9199
 HP:0100728	Germ cell neoplasia	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0100729	Large face	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0100730	Bronchogenic cyst	is_observable_through	MAXO:0010314	lung CT	ORCID:0000-0002-0736-9199
@@ -20754,7 +20759,7 @@ HP:0410157	Increased level of N-acetylneuraminic acid in fibroblasts	is_observab
 HP:0410166	Defective interstrand cross-link repair	is_observable_through	MAXO:0035025	in vitro DNA repair study	ORCID:0000-0002-0736-9199
 HP:0410167	Abnormal morphology of the chest musculature	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0410168	Abnormality of the back musculature	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
-HP:0410169	Abnormal morphology of the shoulder musculature	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0410169	Abnormal morphology of the shoulder musculature	is_observable_through	MAXO:0010207	musculoskeletal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0410170	Hippocampal atrophy	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0410171	Increased cotinine level	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0410172	Blood xenobiotic	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
@@ -21040,7 +21045,7 @@ HP:0430011	Defect of palpebral conjunctiva	is_observable_through	MAXO:0000703	op
 HP:0430012	Incomplete ossification of palatine bone	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0430013	Absent palatine bone ossification	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0430014	Abnormality of musculature of soft palate	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
-HP:0430015	Abnormal morphology of musculature of pharynx	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0430015	Abnormal morphology of musculature of pharynx	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0430016	Abnormality of tensor veli palatini muscle	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0430017	Abnormality of uvular muscle	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0430018	Abnormality of nasal musculature	is_observable_through	MAXO:0000425	MRI of the head	ORCID:0000-0002-0736-9199
@@ -21207,7 +21212,6 @@ HP:0500016	Abnormal cardiac MRI	is_observable_through	MAXO:0001303	cardiac MRI	O
 HP:0500016	Abnormal cardiac MRI	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0500017	Abnormal cardiac catheterization	is_observable_through	MAXO:0035118	cardiac catheterization	ORCID:0000-0002-0736-9199
 HP:0500018	Abnormal cardiac exercise stress test	is_observable_through	MAXO:0035117	cardiac exercise stress test	ORCID:0000-0002-0736-9199
-HP:0500019	Abnormal resting energy expenditure from metabolic cart test	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0500020	Abnormal cardiac biomarker test	is_observable_through	MAXO:0000566	clinical chemistry assessment	ORCID:0000-0002-0736-9199
 HP:0500021	Reduced brain gamma-aminobutyric acid level by MRS	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0500021	Reduced brain gamma-aminobutyric acid level by MRS	is_observable_through	MAXO:0020033	magnetic resonance spectroscopy	ORCID:0000-0002-0736-9199
@@ -23578,7 +23582,9 @@ HP:6000410	Small intestine mass	is_prenatally_observable_through	MAXO:0000520	fe
 HP:6000410	Small intestine mass	is_observable_through	MAXO:0010200	abdominal ultrasonography	ORCID:0000-0002-0736-9199
 HP:6000410	Small intestine mass	is_observable_through	MAXO:0010311	abdominal CT	ORCID:0000-0002-0736-9199
 HP:6000410	Small intestine mass	is_observable_through	MAXO:0035048	upper GI radiography with contrast	ORCID:0000-0002-0736-9199
+HP:6000411	Facial nerve compression	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:6000411	Facial nerve compression	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:6000411	Facial nerve compression	is_observable_through	MAXO:0010312	head CT	ORCID:0000-0002-0736-9199
 HP:6000412	Pulmonary perfusion defect	is_observable_through	MAXO:0001313	X-ray pulmonary angiography procedure	ORCID:0000-0002-0736-9199
 HP:6000412	Pulmonary perfusion defect	is_observable_through	MAXO:0010320	CT pulmonary angiogram	ORCID:0000-0002-0736-9199
 HP:6000412	Pulmonary perfusion defect	is_observable_through	MAXO:0020014	ventilation/perfusion lung scan	ORCID:0000-0002-0736-9199
