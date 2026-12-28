@@ -953,3 +953,6 @@ MONDO:0009104	Donnai-Barrow syndrome	PMID:21756462	MAXO:0009025	cochlear device 
 MONDO:0007037	Achondroplasia	PMID:1785332	MAXO:0000780	human growth hormone replacement therapy	HP:0004322	prevents	PCS				0000-0002-0736-9199		2024-08-03
 MONDO:0007037	Achondroplasia	PMID:9539301	MAXO:0000780	human growth hormone replacement therapy	HP:0004322	treats	PCS				0000-0002-0736-9199		2024-08-03
 MONDO:0007919	lymphatic malformation 1	PMID:28748022	MAXO:0000011	physical therapy	HP:0001004	treats	PCS				0000-0002-0736-9199		2024-07-20
+MONDO:0008723	very long chain acyl-CoA dehydrogenase deficiency	PMID:9709714	MAXO:0010006	carnitine supplementation	HP:0003234	treats	PCS				ORCID:0000-0002-0736-9199		2026-12-28
+MONDO:0008723	very long chain acyl-CoA dehydrogenase deficiency	PMID:9709714	MAXO:0000766	low fat diet intake	MONDO:0008723	treats	PCS				ORCID:0000-0002-0736-9199		2026-12-28
+MONDO:0008723	very long chain acyl-CoA dehydrogenase deficiency	PMID:9709714	MAXO:0000097	fasting avoidance	MONDO:0008723	treats	PCS				ORCID:0000-0002-0736-9199		2026-12-28
