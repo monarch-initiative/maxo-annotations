@@ -832,7 +832,9 @@ HP:0000722	Compulsive behaviors	is_observable_through	MAXO:0000714	psychiatrist 
 HP:0000723	Restrictive behavior	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0000725	Psychotic episodes	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0000726	Dementia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0000726	Dementia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0000727	Frontal lobe dementia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0000727	Frontal lobe dementia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0000728	Reduced ability to form peer relationships	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0000729	Autistic behavior	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0000732	Inflexible adherence to routines	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
@@ -2335,6 +2337,7 @@ HP:0002144	Tethered cord	is_prenatally_observable_through	MAXO:0000520	fetal ult
 HP:0002144	Tethered cord	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0002144	Tethered cord	is_observable_through	MAXO:0035014	MRI of the spinal cord	ORCID:0000-0002-0736-9199
 HP:0002145	Frontotemporal dementia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0002145	Frontotemporal dementia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0002148	Hypophosphatemia	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0002149	Hyperuricemia	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0002150	Hypercalciuria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
@@ -2534,6 +2537,7 @@ HP:0002350	Cerebellar cyst	is_prenatally_observable_through	MAXO:0001478	fetal M
 HP:0002352	Leukoencephalopathy	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0002353	EEG abnormality	is_observable_through	MAXO:0000932	electroencephalography	ORCID:0000-0002-0736-9199
 HP:0002354	Memory impairment	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0002354	Memory impairment	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0002356	Writer's cramp	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002359	Frequent falls	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002360	Sleep disturbance	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
@@ -2605,6 +2609,7 @@ HP:0002436	Occipital meningocele	is_prenatally_observable_through	MAXO:0000520	f
 HP:0002436	Occipital meningocele	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
 HP:0002436	Occipital meningocele	is_observable_through	MAXO:0010316	brain CT	ORCID:0000-0002-0736-9199
 HP:0002439	Frontolimbic dementia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0002439	Frontolimbic dementia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0002442	Dyscalculia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002444	Hypothalamic hamartoma	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002444	Hypothalamic hamartoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -2717,6 +2722,7 @@ HP:0002546	Incomprehensible speech	is_observable_through	MAXO:0000714	psychiatri
 HP:0002546	Incomprehensible speech	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002548	Parkinsonism with favorable response to dopaminergic medication	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0002549	Deficit in phonologic short-term memory	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0002549	Deficit in phonologic short-term memory	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0002550	Absent facial hair	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0002552	Trichodysplasia	is_observable_through	MAXO:0000671	dermatology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0002553	Highly arched eyebrow	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -2819,6 +2825,7 @@ HP:0002641	Peripheral thrombosis	is_observable_through	MAXO:0000720	vascular sur
 HP:0002642	Arteriovenous fistulas of celiac and mesenteric vessels	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002642	Arteriovenous fistulas of celiac and mesenteric vessels	is_observable_through	MAXO:0001259	angiography	ORCID:0000-0002-0736-9199
 HP:0002643	Neonatal respiratory distress	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
+HP:0002643	Neonatal respiratory distress	is_observable_through	MAXO:0000925	Apgar testing	ORCID:0000-0002-0736-9199
 HP:0002644	Abnormal pelvic girdle bone morphology	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0003-1502-5000
 HP:0002644	Abnormal pelvic girdle bone morphology	is_observable_through	MAXO:0001253	pelvic radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0002645	Wormian bones	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
@@ -6046,6 +6053,7 @@ HP:0007011	Fourth cranial nerve palsy	is_observable_through	MAXO:0000716	neurolo
 HP:0007015	Poor gross motor coordination	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007016	Corticospinal tract hypoplasia	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0007017	Progressive forgetfulness	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0007017	Progressive forgetfulness	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0007018	Attention deficit hyperactivity disorder	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0007020	Progressive spastic paraplegia	is_observable_through	MAXO:0000527	physical examination	ORCID:0000-0002-0736-9199
 HP:0007020	Progressive spastic paraplegia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -6133,6 +6141,7 @@ HP:0007115	Naso-orbital encephalocele	is_prenatally_observable_through	MAXO:0001
 HP:0007115	Naso-orbital encephalocele	is_observable_through	MAXO:0010318	skull CT	ORCID:0000-0002-0736-9199
 HP:0007117	Corticospinal tract atrophy	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0007123	Subcortical dementia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0007123	Subcortical dementia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0007126	Proximal amyotrophy	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0007129	Cerebellar medulloblastoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
 HP:0007129	Cerebellar medulloblastoma	is_prenatally_observable_through	MAXO:0001478	fetal MRI	ORCID:0000-0003-1502-5000
@@ -8818,6 +8827,7 @@ HP:0010531	Spinal myoclonus	is_observable_through	MAXO:0000716	neurologist evalu
 HP:0010532	Paroxysmal vertigo	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0010533	Spasmus nutans	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0010534	Transient global amnesia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0010534	Transient global amnesia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0010535	Sleep apnea	is_observable_through	MAXO:0000679	sleep medicine specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0010535	Sleep apnea	is_observable_through	MAXO:0000912	assessment for sleep disturbance	ORCID:0000-0002-0736-9199
 HP:0010536	Central sleep apnea	is_observable_through	MAXO:0000679	sleep medicine specialist evaluation	ORCID:0000-0002-0736-9199
@@ -8929,7 +8939,7 @@ HP:0010648	Dermal translucency	is_observable_through	MAXO:0000671	dermatology sp
 HP:0010649	Flat nasal alae	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0010650	Hypoplasia of the premaxilla	is_observable_through	MAXO:0001254	skull radiograph procedure	ORCID:0000-0002-0736-9199
 HP:0010651	Abnormal meningeal morphology	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
-HP:0010652	Abnormal dura mater morphology	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
+HP:0010652	Abnormal dura mater morphology	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0010653	Abnormality of the falx cerebri	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0010654	Aplasia of the falx cerebri	is_observable_through	MAXO:0000427	MRI of the brain	ORCID:0000-0002-0736-9199
 HP:0010655	Epiphyseal stippling	is_observable_through	MAXO:0000595	radiograph imaging procedure	ORCID:0000-0002-0736-9199
@@ -9562,8 +9572,7 @@ HP:0011223	Metopic depression	is_observable_through	MAXO:0010318	skull CT	ORCID:
 HP:0011224	Ablepharon	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011225	Epiblepharon	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:0011226	Aplasia/Hypoplasia of the eyelid	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
-HP:0011227	Elevated circulating C-reactive protein concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
-HP:0011227	Elevated circulating C-reactive protein concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
+HP:0011227	Elevated circulating C-reactive protein concentration	is_observable_through	MAXO:0000551	C-reactive protein biomarker assessment	ORCID:0000-0002-0736-9199
 HP:0011228	Horizontal eyebrow	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0011228	Horizontal eyebrow	is_observable_through	MAXO:0035069	dysmorphology assessment	ORCID:0000-0002-0736-9199
 HP:0011229	Broad eyebrow	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -11053,7 +11062,6 @@ HP:0012332	Abnormal autonomic nervous system physiology	is_observable_through	MA
 HP:0012333	Abnormal sudomotor regulation	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012334	Extrahepatic cholestasis	is_observable_through	MAXO:0000686	gastroenterologist evaluation	ORCID:0000-0002-0736-9199
 HP:0012337	Abnormal homeostasis	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
-HP:0012338	Abnormal energy expenditure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0012339	Increased resting energy expenditure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0012340	Decreased resting energy expenditure	is_observable_through	MAXO:0000001	medical action	ORCID:0000-0002-0736-9199
 HP:0012341	Microprolactinoma	is_observable_through	MAXO:0000691	medical oncologist evaluation	ORCID:0000-0002-0736-9199
@@ -13336,6 +13344,7 @@ HP:0030217	Limb apraxia	is_observable_through	MAXO:0000716	neurologist evaluatio
 HP:0030218	Punding	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0030218	Punding	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
 HP:0030219	Semantic dementia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0030219	Semantic dementia	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0030221	Sweet craving	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0030222	Visual agnosia	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0030222	Visual agnosia	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
@@ -16065,10 +16074,8 @@ HP:0032432	Increased HDL3c concentration	is_observable_through	MAXO:0000787	bloo
 HP:0032433	Decreased HDL3c concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
 HP:0032434	Delayed umbilical cord separation	is_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
 HP:0032435	Neonatal omphalitis	is_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
-HP:0032436	Abnormal circulating C-reactive protein concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
-HP:0032436	Abnormal circulating C-reactive protein concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
-HP:0032437	Decreased circulating C-reactive protein concentration	is_observable_through	MAXO:0000787	blood chemistry measurement	ORCID:0000-0002-0736-9199
-HP:0032437	Decreased circulating C-reactive protein concentration	is_observable_through	MAXO:0000865	protein measurement in blood	ORCID:0000-0002-0736-9199
+HP:0032436	Abnormal circulating C-reactive protein concentration	is_observable_through	MAXO:0000551	C-reactive protein biomarker assessment	ORCID:0000-0002-0736-9199
+HP:0032437	Decreased circulating C-reactive protein concentration	is_observable_through	MAXO:0000551	C-reactive protein biomarker assessment	ORCID:0000-0002-0736-9199
 HP:0032438	Platelet anisocytosis	is_observable_through	MAXO:0000829	blood cell measurement	ORCID:0000-0002-0736-9199
 HP:0032439	Airborn particle hypersensitivity	is_observable_through	MAXO:0000666	allergologist evaluation	ORCID:0000-0002-0736-9199
 HP:0032445	Pulmonary cyst	is_observable_through	MAXO:0010314	lung CT	ORCID:0000-0002-0736-9199
@@ -16669,6 +16676,7 @@ HP:0033039	Increased circulating precipitin concentration	is_observable_through	
 HP:0033040	Anti-Sm antibody positivity	is_observable_through	MAXO:0000609	serology testing	ORCID:0000-0002-0736-9199
 HP:0033041	Cytokine storm	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
 HP:0033042	Abnormal chorion morphology	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	ORCID:0000-0002-0736-9199
+HP:0033043	Edematous chorionic villi	is_observable_through	MAXO:0000536	chorionic villus sampling	ORCID:0000-0002-0736-9199
 HP:0033043	Edematous chorionic villi	is_observable_through	MAXO:0000702	obstetrics and gynecology specialist evaluation	ORCID:0000-0002-0736-9199
 HP:0033044	Motor regression	is_observable_through	MAXO:0035041	neurodevelopmental assessment	ORCID:0000-0002-0736-9199
 HP:0033045	Bipedal edema	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -17373,11 +17381,17 @@ HP:0033684	Abnormal muscle fiber-type distribution	is_observable_through	MAXO:00
 HP:0033685	Fiber type grouping	is_observable_through	MAXO:0000387	biopsy of muscle tissue	ORCID:0000-0002-0736-9199
 HP:0033686	Mitochondrial hypertrophy	is_observable_through	MAXO:0035064	electron microscopic study	ORCID:0000-0002-0736-9199
 HP:0033687	Short term memory impairment	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033687	Short term memory impairment	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0033688	Long term memory impairment	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033688	Long term memory impairment	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0033689	Anterograde memory impairment	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033689	Anterograde memory impairment	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0033690	Retrograde memory impairment	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033690	Retrograde memory impairment	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0033691	Procedural memory loss	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033691	Procedural memory loss	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0033692	Declarative memory loss	is_observable_through	MAXO:0000716	neurologist evaluation	ORCID:0000-0002-0736-9199
+HP:0033692	Declarative memory loss	is_observable_through	MAXO:0009022	memory assessement	ORCID:0000-0002-0736-9199
 HP:0033693	Phantosmia	is_observable_through	MAXO:0000706	otolaryngologist evaluation	ORCID:0000-0002-0736-9199
 HP:0033694	Tactile hallucination	is_observable_through	MAXO:0000714	psychiatrist evaluation	ORCID:0000-0002-0736-9199
 HP:0033695	Occupational disability	is_observable_through	MAXO:0000487	clinical assessment	ORCID:0000-0002-0736-9199
@@ -23395,6 +23409,7 @@ HP:6000261	Absent circulating kappa chain-bearing immunoglobulin	is_observable_t
 HP:6000262	Pseudoglioma	is_observable_through	MAXO:0000703	ophthalmologist evaluation	ORCID:0000-0002-0736-9199
 HP:6000263	Papillary dermal edema	is_observable_through	MAXO:0000423	biopsy of skin	ORCID:0000-0002-0736-9199
 HP:6000264	Fetal tachycardia	is_prenatally_observable_through	MAXO:0000520	fetal ultrasonography	ORCID:0000-0002-0736-9199
+HP:6000264	Fetal tachycardia	is_observable_through	MAXO:0000796	fetal heart rate monitoring	ORCID:0000-0002-0736-9199
 HP:6000264	Fetal tachycardia	is_prenatally_observable_through	MAXO:0009007	fetal echocardiography	ORCID:0000-0002-0736-9199
 HP:6000265	Elevated urinary 3-hydroxykynurenine level	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
 HP:6000266	2-oxoadipic aciduria	is_observable_through	MAXO:0000789	urine chemistry measurement	ORCID:0000-0002-0736-9199
