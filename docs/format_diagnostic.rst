@@ -5,7 +5,7 @@ MAxO Diagnostic Annotations: Format
 ===================================
 
 The
-`maxo_diagnostic_annotations.tsv <https://github.com/monarch-initiative/maxo-annotations/blob/master/annotations/maxo_diagnostic_annotations.tsv>`_
+`maxo_diagnostic_annotations.tsv <https://github.com/monarch-initiative/maxo-annotations/blob/main/data/poet/maxo_diagnostic_annotations.tsv>`_
 file contains six columns separated by tabs (*TSV* format).
 
 - hpo_id
