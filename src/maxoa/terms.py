@@ -30,9 +30,13 @@ def _build_replacement_map() -> dict[str, tuple[str, str]]:
     replacements: dict[str, tuple[str, str]] = {}
     for term in ont.terms():
         if term.obsolete and term.replaced_by:
-            for replacement in term.replaced_by:
-                replacements[term.id] = (replacement.id, replacement.name or "")
-                break  # take first replacement
+            try:
+                replacement = next(iter(term.replaced_by))  # take first replacement
+            except KeyError as e:
+                # e.g. MAXO:0000548, replaced by an OBI term that maxo.owl does not contain
+                logger.warning("Replacement %s of %s is not in MAxO, skipped", e, term.id)
+                continue
+            replacements[term.id] = (replacement.id, replacement.name or "")
     logger.info("Found %d obsolete terms with replacements", len(replacements))
     return replacements
 
