@@ -30,7 +30,7 @@ All annotation files share the same TSV schema (15 columns):
 | `source_id` | PMID or URL |
 | `maxo_id` | MAxO term identifier |
 | `maxo_name` | MAxO term label |
-| `hpo_id` | HPO term identifier |
+| `hpo_id` | HPO term identifier, `HP:0000118` (Phenotypic abnormality) if the action is for the whole disease |
 | `relation` | `TREATS`, `PREVENTS`, etc. |
 | `evidence` | Evidence code (e.g. `PCS`, `TAS`) |
 | `extension_id` | Optional extension term ID |
@@ -47,13 +47,15 @@ All annotation files share the same TSV schema (15 columns):
 
 Replace `data/poet/annotations.tsv` with the latest export from the POET curation system.
 
+Corrections are made directly in `data/poet/annotations.tsv` and not in POET, so a new export overwrites them.
+
 ### 2. Generate automaxo annotations
 
 ```bash
 maxoa generate automaxo
 ```
 
-Reads all `data/automaxo/*.tsv` files, deduplicates, and writes `data/automaxo/automaxo-annotations.tsv`. Also writes a per-disease summary to `am_summary.tsv`.
+Reads all `data/automaxo/maxo_*.tsv` files, deduplicates, and writes `data/automaxo/automaxo-annotations.tsv`. Also writes a per-disease summary to `am_summary.tsv`.
 
 Options:
 - `-a` / `--automaxo-dir` — override source directory (default: `data/automaxo/`)
