@@ -47,6 +47,8 @@ All annotation files share the same TSV schema (15 columns):
 
 Replace `data/poet/annotations.tsv` with the latest export from the POET curation system.
 
+Corrections are made directly in `data/poet/annotations.tsv` and not in POET, so a new export overwrites them.
+
 ### 2. Generate automaxo annotations
 
 ```bash
