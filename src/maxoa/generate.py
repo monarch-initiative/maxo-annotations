@@ -23,6 +23,10 @@ ANNOT_COLUMNS = [
 ]
 
 
+# HPO root term, used in some curation files for "the whole disease"
+PHENOTYPIC_ABNORMALITY = "HP:0000118"
+
+
 class AutomaxoEntry:
     """One annotation row from an automaxo curation TSV."""
 
@@ -32,7 +36,8 @@ class AutomaxoEntry:
         self.source_id = row["source_id"]
         self.maxo_id = row["maxo_id"]
         self.maxo_name = row["maxo_name"]
-        self.hpo_id = row["hpo_id"]
+        # An annotation of the whole disease has the Mondo id of the disease as hpo_id
+        self.hpo_id = self.disease_id if row["hpo_id"] == PHENOTYPIC_ABNORMALITY else row["hpo_id"]
         self.relation = row["relation"]
         self.evidence = row["evidence"]
         self.extension_id = row["extension_id"]
@@ -112,14 +117,17 @@ def _get_disease_summary_row(
     annot_list: typing.List[AutomaxoEntry], hpo: hpotk.Ontology
 ) -> typing.List[str]:
     unique_maxo = {e.maxo_id for e in annot_list}
-    unique_hpo = {e.hpo_id for e in annot_list}
+    unique_hpo = {e.hpo_id for e in annot_list if e.hpo_id != e.disease_id}
     example = random.choice(annot_list)
     disease_str = f"{example.disease_name} ({example.disease_id})"
     maxo_str = f"{example.maxo_name} ({example.maxo_id})"
     hpo_id = example.hpo_id
-    if hpo_id not in hpo:
+    if hpo_id == example.disease_id:
+        hpo_str = disease_str
+    elif hpo_id in hpo:
+        hpo_str = f"{hpo.get_term(hpo_id).name} ({hpo_id})"
+    else:
         raise ValueError(f"HPO term not found: {hpo_id}")
-    hpo_str = disease_str if hpo_id == "HP:0000118" else f"{hpo.get_term(hpo_id).name} ({hpo_id})"
     return [disease_str, str(len(annot_list)), str(len(unique_maxo)), str(len(unique_hpo)), maxo_str, example.relation, hpo_str]
 
 
@@ -174,7 +182,8 @@ def automaxo(automaxo_dir: Path, out: Path, dry_run: bool) -> None:
     for entries in disease_to_entries.values():
         for e in entries:
             unique_maxo.add(e.maxo_id)
-            unique_hpo.add(e.hpo_id)
+            if e.hpo_id != e.disease_id:
+                unique_hpo.add(e.hpo_id)
             total += 1
     click.echo(f"Total annotations: {total}  |  Unique HPO: {len(unique_hpo)}  |  Unique MAxO: {len(unique_maxo)}")
 
