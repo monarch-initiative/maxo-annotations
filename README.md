@@ -73,3 +73,15 @@ Custom output path:
 ```bash
 maxoa merge path/to/output.tsv
 ```
+
+### 4. Validate
+
+```bash
+uv sync
+uv run make -k validate
+```
+
+- `validate-treatment` / `validate-diagnostic`: `linkml-validate` against `src/maxoa/schema/maxoa.yaml` (required columns, id patterns, `relation`/`evidence`/`predicate_id` values, ORCIDs, ISO dates). Errors name the row index (0-based, header and `#` lines not counted).
+- `validate-terms`: downloads `maxo.obo`, `hp.obo` and `mondo.obo` to `tmp/` and runs `src/maxoa/check_terms.py` (OAK) on both files. Unknown and obsolete ids fail (with the replacement); label mismatches are printed only.
+
+`make tmp/maxoa.schema.json` generates a JSON Schema from the LinkML schema, for validating rows in other languages (e.g. the Rust `jsonschema` crate).
