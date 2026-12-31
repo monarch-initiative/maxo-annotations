@@ -31,8 +31,7 @@ The `p2gx-schemas documentation <https://p2gx.github.io/p2gx-schemas/elements/cl
 
 Each row in the table specifies a medical action for the management of a specific clinical 
 feature (HPO term) in the context of a specific disease. In some cases, the medical action can 
-be said to treat the entire disease, in which case the disease_id (a Mondo term) is used instead 
-of an HPO term.
+be said to treat the entire disease, in which case the hpo_id is HP:0000118 (Phenotypic abnormality).
 
 
 The comment column contains free text with additional information about the annotation. The other column is

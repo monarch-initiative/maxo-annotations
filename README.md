@@ -30,7 +30,7 @@ All annotation files share the same TSV schema (15 columns):
 | `source_id` | PMID or URL |
 | `maxo_id` | MAxO term identifier |
 | `maxo_name` | MAxO term label |
-| `hpo_id` | HPO term identifier |
+| `hpo_id` | HPO term identifier, `HP:0000118` (Phenotypic abnormality) if the action is for the whole disease |
 | `relation` | `TREATS`, `PREVENTS`, etc. |
 | `evidence` | Evidence code (e.g. `PCS`, `TAS`) |
 | `extension_id` | Optional extension term ID |
