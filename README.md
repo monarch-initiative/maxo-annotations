@@ -53,7 +53,7 @@ Replace `data/poet/annotations.tsv` with the latest export from the POET curatio
 maxoa generate automaxo
 ```
 
-Reads all `data/automaxo/*.tsv` files, deduplicates, and writes `data/automaxo/automaxo-annotations.tsv`. Also writes a per-disease summary to `am_summary.tsv`.
+Reads all `data/automaxo/maxo_*.tsv` files, deduplicates, and writes `data/automaxo/automaxo-annotations.tsv`. Also writes a per-disease summary to `am_summary.tsv`.
 
 Options:
 - `-a` / `--automaxo-dir` — override source directory (default: `data/automaxo/`)

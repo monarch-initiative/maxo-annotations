@@ -64,9 +64,10 @@ class AutomaxoEntry:
 
     @staticmethod
     def parse_dir(directory: Path) -> typing.Dict[str, typing.List["AutomaxoEntry"]]:
-        tsv_files = sorted(directory.glob("*.tsv"))
+        # maxo_*.tsv leaves out automaxo-annotations.tsv, the output of the last run
+        tsv_files = sorted(directory.glob("maxo_*.tsv"))
         if not tsv_files:
-            raise click.ClickException(f"No *.tsv files found in {directory}")
+            raise click.ClickException(f"No maxo_*.tsv files found in {directory}")
         logger.info("Found %d automaxo files in %s", len(tsv_files), directory)
 
         seen: set[AutomaxoEntry] = set()
@@ -145,7 +146,7 @@ def generate() -> None:
 
 
 @generate.command()
-@click.option("-a", "--automaxo-dir", default=str(REPO_ROOT / "data" / "automaxo"), show_default=True, type=click.Path(exists=True, file_okay=False, path_type=Path), help="Directory containing automaxo *.tsv files")
+@click.option("-a", "--automaxo-dir", default=str(REPO_ROOT / "data" / "automaxo"), show_default=True, type=click.Path(exists=True, file_okay=False, path_type=Path), help="Directory containing automaxo maxo_*.tsv files")
 @click.option("-o", "--out", default=str(REPO_ROOT / "data" / "reports" / "automaxo_report.tsv"), type=click.Path(path_type=Path), show_default=True, help="Summary output file")
 @click.option("--dry-run", is_flag=True, help="Check overlaps and write summary without writing annotations file")
 def automaxo(automaxo_dir: Path, out: Path, dry_run: bool) -> None:
